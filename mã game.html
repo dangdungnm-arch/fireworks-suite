@@ -1,0 +1,1459 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Fireworks Pro Suite — 5 Cổng Liên Kết, Thẻ Hologram SHA-256 &amp; VIP 1–10</title>
+  <style>
+    :root {
+      --bg-0: #02050d;
+      --bg-1: #071124;
+      --panel: rgba(9, 17, 34, 0.92);
+      --panel-2: rgba(4, 9, 20, 0.84);
+      --border: rgba(148, 163, 184, 0.22);
+      --text: #e2e8f0;
+      --muted: #94a3b8;
+      --emerald: #34d399;
+      --amber: #fbbf24;
+      --sky: #38bdf8;
+      --rose: #fb7185;
+      --violet: #a78bfa;
+    }
+    * { box-sizing: border-box; }
+    html, body {
+      margin: 0; padding: 0; min-height: 100%;
+      background:
+        radial-gradient(circle at 14% 8%, rgba(56, 189, 248, 0.14), transparent 42%),
+        radial-gradient(circle at 86% 10%, rgba(251, 191, 36, 0.12), transparent 45%),
+        linear-gradient(180deg, var(--bg-0) 0%, var(--bg-1) 100%);
+      color: var(--text);
+      font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      overflow-x: hidden;
+    }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    .hidden { display: none !important; }
+    .glass {
+      background: var(--panel); border: 1px solid var(--border); border-radius: 22px;
+      box-shadow: 0 18px 48px rgba(0, 0, 0, 0.55);
+    }
+    .glass-sm {
+      background: var(--panel-2); border: 1px solid rgba(148, 163, 184, 0.16); border-radius: 16px;
+    }
+    .scroll-y { overflow-y: auto; }
+    .scroll-y::-webkit-scrollbar { width: 6px; height: 6px; }
+    .scroll-y::-webkit-scrollbar-track { background: rgba(15, 23, 42, 0.45); }
+    .scroll-y::-webkit-scrollbar-thumb { background: rgba(100, 116, 139, 0.55); border-radius: 999px; }
+
+    .shell { min-height: 100vh; display: flex; flex-direction: column; }
+    .container { width: 100%; max-width: 1320px; margin: 0 auto; padding: 14px; }
+    .row { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+    .between { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; }
+    .grid-2 { display: grid; grid-template-columns: repeat(1, minmax(0, 1fr)); gap: 12px; }
+    .grid-3 { display: grid; grid-template-columns: repeat(1, minmax(0, 1fr)); gap: 12px; }
+    .grid-4 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+    .grid-5 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+    .grid-6 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+    .stage-layout { display: grid; grid-template-columns: minmax(0, 1fr); gap: 14px; }
+    .shop-layout { display: grid; grid-template-columns: minmax(0, 1fr); gap: 16px; }
+    @media (min-width: 768px) {
+      .grid-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .grid-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+      .grid-5 { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+      .grid-6 { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+      .shop-layout { grid-template-columns: 5fr 7fr; }
+    }
+    @media (min-width: 1024px) {
+      .grid-4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+      .stage-layout { grid-template-columns: 8fr 4fr; }
+    }
+
+    header {
+      position: sticky; top: 0; z-index: 40;
+      background: rgba(5, 11, 24, 0.94); border-bottom: 1px solid var(--border); backdrop-filter: blur(12px);
+    }
+    .brand-icon {
+      width: 40px; height: 40px; border-radius: 14px; display: grid; place-items: center; font-size: 20px; flex-shrink: 0;
+      background: linear-gradient(135deg, rgba(251,191,36,0.25), rgba(56,189,248,0.25)); border: 1px solid rgba(251,191,36,0.45);
+    }
+    .pill {
+      display: inline-flex; align-items: center; gap: 5px; padding: 3px 9px; border-radius: 999px; font-size: 11px; font-weight: 700;
+      border: 1px solid rgba(148,163,184,0.25); background: rgba(15,23,42,0.75);
+    }
+    .nav-grid {
+      display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px; padding: 4px; border-radius: 16px;
+      background: rgba(2,6,14,0.85); border: 1px solid var(--border);
+    }
+    @media (min-width: 640px) { .nav-grid { grid-template-columns: repeat(5, minmax(0, 1fr)); } }
+    .portal-tab {
+      padding: 9px 10px; border-radius: 12px; border: 1px solid transparent; background: transparent;
+      color: var(--muted); font-size: 12px; font-weight: 700; cursor: pointer;
+    }
+    .portal-tab.active-fireworks { background: rgba(52,211,153,0.2); border-color: rgba(52,211,153,0.55); color: #a7f3d0; }
+    .portal-tab.active-shop      { background: rgba(251,191,36,0.2); border-color: rgba(251,191,36,0.55); color: #fde68a; }
+    .portal-tab.active-getkey    { background: rgba(56,189,248,0.2); border-color: rgba(56,189,248,0.55); color: #bae6fd; }
+    .portal-tab.active-stats     { background: rgba(167,139,250,0.2); border-color: rgba(167,139,250,0.55); color: #ddd6fe; }
+    .portal-tab.active-admin     { background: rgba(251,113,133,0.2); border-color: rgba(251,113,133,0.55); color: #fecdd3; }
+
+    button { cursor: pointer; font-family: inherit; }
+    .btn {
+      padding: 10px 14px; border-radius: 14px; border: 1px solid rgba(148,163,184,0.25);
+      background: rgba(255,255,255,0.08); color: #f8fafc; font-size: 12px; font-weight: 700;
+      transition: transform 0.1s ease, filter 0.15s ease;
+    }
+    .btn:hover:not(:disabled) { filter: brightness(1.1); }
+    .btn:active:not(:disabled) { transform: scale(0.98); }
+    .btn:disabled { opacity: 0.45; cursor: not-allowed; }
+    .btn-amber { background: var(--amber); color: #090d16; border-color: #fde68a; font-weight: 800; }
+    .btn-emerald { background: var(--emerald); color: #04130d; border-color: #a7f3d0; font-weight: 800; }
+    .btn-sky { background: var(--sky); color: #05131f; border-color: #bae6fd; font-weight: 800; }
+    .btn-rose { background: rgba(244,63,94,0.22); color: #fecdd3; border-color: rgba(251,113,133,0.55); }
+    .btn-grad { background: linear-gradient(90deg, #34d399, #38bdf8, #fbbf24); color: #050914; border: none; font-weight: 900; }
+    .input, select {
+      width: 100%; padding: 10px 12px; border-radius: 12px; background: rgba(2, 6, 15, 0.8);
+      border: 1px solid rgba(148,163,184,0.25); color: #f8fafc; font-size: 13px; outline: none;
+    }
+    .input:focus, select:focus { border-color: var(--amber); }
+
+    .tier-card {
+      padding: 12px; text-align: left; border-radius: 16px;
+      border: 1px solid rgba(148,163,184,0.18); background: rgba(4,9,20,0.82);
+      display: flex; flex-direction: column; gap: 4px;
+    }
+    .tier-card.active {
+      border-color: #34d399; background: rgba(52,211,153,0.16);
+      box-shadow: 0 0 0 1px rgba(52,211,153,0.45);
+    }
+
+    .stage-wrap { position: relative; }
+    canvas.stage-canvas {
+      display: block; width: 100%; height: 410px; border-radius: 18px;
+      background: #02050d; touch-action: none; cursor: crosshair;
+    }
+    @media (min-width: 1024px) { canvas.stage-canvas { height: 490px; } }
+    .lock-overlay {
+      position: absolute; inset: 0; border-radius: 18px; background: rgba(2, 6, 15, 0.86); backdrop-filter: blur(6px);
+      display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 20px; text-align: center; gap: 10px;
+    }
+    .tube-grid {
+      display: grid; grid-template-columns: repeat(10, minmax(0, 1fr)); gap: 4px; padding: 8px; border-radius: 14px;
+      background: rgba(2,6,15,0.75); border: 1px solid rgba(148,163,184,0.16);
+    }
+    @media (min-width: 640px) { .tube-grid { grid-template-columns: repeat(15, minmax(0, 1fr)); } }
+    .tube-btn {
+      padding: 6px 2px; border-radius: 8px; font-size: 10px; font-weight: 700;
+      border: 1px solid rgba(148,163,184,0.25); background: rgba(30,41,59,0.7); color: #cbd5e1;
+    }
+    .tube-btn.ready { background: rgba(52,211,153,0.22); border-color: rgba(52,211,153,0.55); color: #a7f3d0; }
+    .tube-btn.aborted { background: rgba(244,63,94,0.24); border-color: rgba(251,113,133,0.55); color: #fecdd3; }
+
+    .holo-card {
+      position: relative; overflow: hidden; border-radius: 22px; padding: 20px; min-height: 205px;
+      border: 1px solid rgba(255,255,255,0.24); background: linear-gradient(135deg, #0f172a 0%, #1e293b 50%, #090d16 100%);
+      box-shadow: 0 22px 54px rgba(0,0,0,0.65); display: flex; flex-direction: column; justify-content: space-between;
+      transition: transform 0.14s ease-out;
+    }
+    .holo-card::after {
+      content: ""; position: absolute; inset: 0; pointer-events: none;
+      background: linear-gradient(115deg, transparent 25%, rgba(255,255,255,0.24) 46%, rgba(255,255,255,0.03) 56%, transparent 76%);
+      transform: translateX(var(--shine, -35%));
+    }
+    .laser-bar {
+      position: absolute; left: 0; right: 0; height: 4px; top: 4%; opacity: 0; pointer-events: none; z-index: 5;
+      background: linear-gradient(90deg, transparent, #38bdf8, #fde047, #34d399, transparent);
+      box-shadow: 0 0 18px #38bdf8, 0 0 34px #fde047;
+    }
+    @keyframes sweep { 0% { top: 4%; opacity: 1; } 50% { top: 92%; opacity: 1; } 100% { top: 4%; opacity: 0; } }
+    .scanning .laser-bar { animation: sweep 1.1s ease-in-out forwards; }
+    @keyframes shake { 0%,100% { transform: translateX(0); } 25% { transform: translateX(-8px); } 75% { transform: translateX(8px); } }
+    .shake { animation: shake 0.32s ease-in-out; }
+
+    .vip-track { width: 100%; height: 10px; border-radius: 999px; background: rgba(2,6,15,0.75); border: 1px solid rgba(255,255,255,0.12); overflow: hidden; }
+    .vip-fill { height: 100%; width: 0%; border-radius: 999px; background: linear-gradient(90deg, #fbbf24, #38bdf8, #34d399); transition: width 0.35s ease; }
+
+    table { width: 100%; border-collapse: collapse; font-size: 12px; }
+    th, td { padding: 9px 10px; border-bottom: 1px solid rgba(148,163,184,0.14); text-align: left; }
+    th { background: rgba(255,255,255,0.04); color: var(--muted); font-size: 11px; text-transform: uppercase; }
+    .flame-cursor {
+      position: fixed; pointer-events: none; z-index: 60; transform: translate(-50%, -85%);
+      width: 24px; height: 36px; border-radius: 50% 50% 25% 25%;
+      background: radial-gradient(circle at 50% 78%, #fffbeb 0%, #fbbf24 45%, #ea580c 78%, transparent 100%);
+      filter: drop-shadow(0 0 12px rgba(251,191,36,0.9));
+    }
+    .toast-host { position: fixed; bottom: 16px; left: 50%; transform: translateX(-50%); z-index: 70; display: flex; flex-direction: column; gap: 8px; pointer-events: none; }
+    .toast { padding: 10px 16px; border-radius: 14px; font-size: 12px; font-weight: 800; background: rgba(9,17,34,0.96); border: 1px solid rgba(251,191,36,0.65); color: #fde68a; }
+    .muted { color: var(--muted); font-size: 12px; }
+    .small { font-size: 11px; color: var(--muted); }
+    .err-text { color: var(--rose); font-size: 12px; font-weight: 700; }
+    .ok-text { color: var(--emerald); font-size: 12px; font-weight: 700; }
+  </style>
+</head>
+<body>
+  <div id="flameCursor" class="flame-cursor hidden"></div>
+  <div id="toastHost" class="toast-host"></div>
+
+  <div class="shell">
+    <header>
+      <div class="container between">
+        <div class="row" style="gap:12px; min-width:0;">
+          <div class="brand-icon">🎆</div>
+          <div style="min-width:0;">
+            <div class="row">
+              <strong style="font-size:15px; color:#fff;">Fireworks Pro Suite</strong>
+              <span id="storageBadge" class="pill mono" style="color:#a7f3d0; border-color:rgba(52,211,153,0.4);">STORAGE: INIT</span>
+              <span id="keyBadge" class="pill mono" style="color:#fecdd3; border-color:rgba(251,113,133,0.4);">KEY: LOCKED</span>
+              <span id="gemBadge" class="pill mono" style="color:#bae6fd; border-color:rgba(56,189,248,0.45);">💎 0</span>
+              <span id="vipBadge" class="pill mono" style="color:#fde68a; border-color:rgba(251,191,36,0.5);">VIP 0</span>
+            </div>
+            <div class="small">5 cổng liên kết • Bậc giá key giảm dần (∞ 250k → 2h 8k) • Chống nạp trùng SHA-256 • VIP 1–10</div>
+          </div>
+        </div>
+
+        <nav class="nav-grid" style="width:100%;" aria-label="Chuyển đổi 5 cổng">
+          <button type="button" data-portal="fireworks" class="portal-tab active-fireworks">🎆 Pháo Hoa Pro</button>
+          <button type="button" data-portal="shop"      class="portal-tab">💎 Shop Thẻ &amp; VIP</button>
+          <button type="button" data-portal="getkey"    class="portal-tab">🔑 Get Key</button>
+          <button type="button" data-portal="stats"     class="portal-tab">📊 Thống Kê</button>
+          <button type="button" data-portal="admin"     class="portal-tab">🛡️ Admin Studio 🔒</button>
+        </nav>
+      </div>
+    </header>
+
+    <main class="container" style="flex:1; display:flex; flex-direction:column; gap:16px;">
+      <!-- PORTAL 1: PHÁO HOA PRO -->
+      <section id="portal-fireworks" style="display:flex; flex-direction:column; gap:14px;">
+        <div class="glass between" style="padding:14px 18px;">
+          <div class="row" style="font-size:12px;">
+            <span id="clientDot" style="width:10px; height:10px; border-radius:999px; background:#fb7185; display:inline-block;"></span>
+            <strong id="clientStateLabel" style="color:#fecdd3;">Chưa mở khóa Key</strong>
+            <span class="muted">|</span>
+            <span class="muted">Key: <strong id="clientKeyLabel" class="mono" style="color:#6ee7b7;">—</strong></span>
+            <span class="muted">|</span>
+            <span class="muted">Hạn: <strong id="clientTtlLabel" class="mono" style="color:#fcd34d;">00:00:00</strong></span>
+            <span class="muted">|</span>
+            <span id="clientVipPerks" class="mono small" style="color:#fcd34d;">VIP 0 • +0% 💎 • +0h TTL • x1.0</span>
+          </div>
+          <div class="row">
+            <button type="button" id="jumpShopBtn" class="btn btn-amber">💎 Mua Key / Nạp Thẻ</button>
+            <button type="button" id="jumpGetKeyBtn" class="btn btn-sky">🔑 Nhập Key</button>
+            <button type="button" id="lockClientBtn" class="btn btn-rose">🔒 Khóa</button>
+          </div>
+        </div>
+
+        <div class="glass between" style="padding:12px 16px;">
+          <div class="row">
+            <strong style="font-size:13px;">🕹️ Arcade Quick-Switcher</strong>
+            <span id="arcadeScorePill" class="pill mono" style="color:#fde68a; border-color:rgba(251,191,36,0.45);">Điểm: 0 (x1.0)</span>
+          </div>
+          <div class="row">
+            <button type="button" data-mode="fireworks" class="arcade-btn btn btn-emerald">🎆 Pháo Hoa</button>
+            <button type="button" data-mode="cannon"    class="arcade-btn btn">💣 Súng Pháo</button>
+            <button type="button" data-mode="plane"     class="arcade-btn btn">✈️ Máy Bay</button>
+            <button type="button" data-mode="race"      class="arcade-btn btn">🏎️ Đua Xe</button>
+          </div>
+        </div>
+
+        <div class="stage-layout">
+          <div class="glass" style="padding:14px; display:flex; flex-direction:column; gap:12px;">
+            <div class="between" style="font-size:12px;">
+              <div class="row">
+                <span class="pill">Kiểu: <strong id="activeStyleLabel" class="mono" style="color:#fde68a;">#001</strong></span>
+                <span class="pill">Bật lửa: <strong id="lighterLabel" style="color:#fecdd3;">TẮT</strong></span>
+                <span class="pill">Giàn: <strong id="rackRemainingLabel" class="mono" style="color:#6ee7b7;">30/30</strong></span>
+              </div>
+              <button type="button" id="audioBtn" class="btn" style="padding:6px 12px; color:#6ee7b7;">🔊 Web Audio: BẬT</button>
+            </div>
+
+            <div class="stage-wrap">
+              <canvas id="stageCanvas" class="stage-canvas"></canvas>
+              <div id="stageLockOverlay" class="lock-overlay">
+                <div style="font-size:32px;">🔒</div>
+                <strong style="font-size:16px; color:#fff;">Cổng Pháo Hoa Pro Đang Khóa</strong>
+                <p class="muted" style="max-width:460px; margin:0;">
+                  Cổng này bảo vệ bằng Key linh hoạt (không dùng tài khoản đăng nhập). Mua Key bằng thẻ Việt ở <strong>Shop Thẻ &amp; VIP</strong> hoặc kích hoạt tại <strong>Get Key</strong>.
+                </p>
+                <div class="row">
+                  <button type="button" id="overlayShopBtn" class="btn btn-amber">💎 Mua Key Thẻ Việt</button>
+                  <button type="button" id="overlayGetKeyBtn" class="btn btn-sky">🔑 Mở Get Key</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="grid-6">
+              <button type="button" id="toggleLighterBtn" class="btn" style="border-color:rgba(251,191,36,0.5); color:#fde68a;">🔥 Bật lửa</button>
+              <button type="button" id="igniteRackBtn"   class="btn" style="border-color:rgba(251,146,60,0.6); color:#fed7aa;">🧨 Đốt giàn</button>
+              <button type="button" id="finaleBtn"       class="btn btn-amber">🎆 Grand Finale</button>
+              <button type="button" id="abortRackBtn"    class="btn btn-rose">🛑 Hủy pháo</button>
+              <button type="button" id="mistBtn"         class="btn" style="border-color:rgba(56,189,248,0.5); color:#bae6fd;">💨 Phun hơi</button>
+              <button type="button" id="reloadRackBtn"   class="btn" style="border-color:rgba(52,211,153,0.5); color:#a7f3d0;">♻️ Nạp 30 ống</button>
+            </div>
+
+            <div style="display:flex; flex-direction:column; gap:6px;">
+              <div class="between small">
+                <span>Giàn 30 ống (bấm từng ống để bắn hoặc ngắt ngòi)</span>
+                <span id="arcadeHint" style="color:#7dd3fc;">Click/Chạm bầu trời để phóng theo kiểu đã chọn</span>
+              </div>
+              <div id="tubeMatrix" class="tube-grid"></div>
+            </div>
+          </div>
+
+          <aside class="glass" style="padding:14px; display:flex; flex-direction:column; gap:10px; max-height:740px;">
+            <div class="between">
+              <strong style="font-size:14px;">100 Kiểu Pháo Hoa (#001–#100)</strong>
+              <span id="catalogCount" class="mono small" style="color:#6ee7b7;">100/100</span>
+            </div>
+            <div class="grid-2">
+              <input id="styleSearchInput" class="input" type="text" placeholder="Tìm tên hoặc #045..." />
+              <select id="styleFilterSelect">
+                <option value="ALL">Tất cả danh mục</option>
+                <option value="RARE">💎 Hiếm (1–10💎)</option>
+                <option value="BQP">BQP / Lễ Hội</option>
+                <option value="HANABI">Hanabi / Cúc</option>
+                <option value="WILLOW">Liễu / Kim Tuyến</option>
+                <option value="STROBE">Chớp Nháy / Zíc-Zắc</option>
+              </select>
+            </div>
+            <div id="styleCatalogList" class="scroll-y" style="flex:1; display:flex; flex-direction:column; gap:6px; padding-right:2px;"></div>
+          </aside>
+        </div>
+      </section>
+
+      <!-- PORTAL 2: SHOP THẺ HOLOGRAM, BẬC GIÁ KEY 10 BẬC, SHA-256 LOCK & VIP 1–10 -->
+      <section id="portal-shop" class="hidden" style="display:flex; flex-direction:column; gap:16px;">
+        <div class="glass" style="padding:20px; display:flex; flex-direction:column; gap:18px;">
+          <div class="between" style="border-bottom:1px solid var(--border); padding-bottom:14px;">
+            <div>
+              <div class="mono small" style="color:#fcd34d; text-transform:uppercase;">SHA-256 Anti-Replay Card Hashing &amp; VIP 1–10</div>
+              <h2 style="margin:4px 0; font-size:20px; color:#fff;">Mua Key Bằng Thẻ Việt — Khóa Mã Đã Dùng Vĩnh Viễn</h2>
+              <p class="muted" style="margin:0;">
+                Hệ thống chuẩn hóa chuỗi (bỏ dấu cách/gạch ngang), băm <strong>SHA-256 + salt</strong> cho cả Seri và Mã thẻ (không lưu PIN thô). Tiền dư tự quy đổi sang <strong style="color:#fcd34d;">1.000đ = 4💎</strong>.
+              </p>
+            </div>
+            <div class="row">
+              <div id="shopGemCounter" class="pill mono" style="padding:8px 14px; font-size:13px; color:#bae6fd; border-color:rgba(56,189,248,0.5);">💎 0</div>
+              <div id="shopVipCounter" class="pill mono" style="padding:8px 14px; font-size:13px; color:#fde68a; border-color:rgba(251,191,36,0.55);">VIP 0</div>
+            </div>
+          </div>
+
+          <div class="glass-sm" style="padding:14px; display:flex; flex-direction:column; gap:10px; border-color:rgba(251,191,36,0.35);">
+            <div class="between">
+              <div class="row">
+                <strong id="vipTierTitle" style="color:#fcd34d; font-size:14px;">👑 VIP 0 — Tân Binh</strong>
+                <span id="vipXpLabel" class="mono small" style="color:#bae6fd;">Tích lũy: 0 / 4💎</span>
+              </div>
+              <span id="vipPerksSummary" class="mono small" style="color:#6ee7b7;">Bonus nạp: +0% • TTL Key: +0h • Combo Arcade: x1.0</span>
+            </div>
+            <div class="vip-track"><div id="vipProgressBar" class="vip-fill"></div></div>
+            <div id="vipTierChips" class="row mono" style="font-size:10px;"></div>
+          </div>
+
+          <div class="glass-sm" style="padding:16px; display:flex; flex-direction:column; gap:12px; border-color:rgba(52,211,153,0.35);">
+            <div class="between">
+              <div>
+                <h3 style="margin:0; font-size:15px; color:#fff;">🔑 Bảng 10 Bậc Giá Key Giảm Dần (∞ 250k → 2h 8k)</h3>
+                <div class="small">Chọn bậc thời hạn, đối chiếu mệnh giá thẻ cào đang chọn và bấm thanh toán.</div>
+              </div>
+              <span id="tierCompareBadge" class="pill mono" style="color:#6ee7b7; border-color:rgba(52,211,153,0.5);">Chọn: Vĩnh viễn (∞) • 250.000đ</span>
+            </div>
+            <div id="tierGrid" class="grid-5"></div>
+            <div class="row">
+              <button type="button" id="buyTierByCardBtn" class="btn btn-emerald" style="flex:1; padding:12px 16px;">🔑 Thanh Toán Mua Key Theo Bậc Bằng Thẻ</button>
+              <button type="button" id="resetTierDefaultBtn" class="btn" style="padding:12px 16px;">↺ Đặt lại bậc mặc định</button>
+            </div>
+          </div>
+
+          <div class="shop-layout">
+            <div style="display:flex; flex-direction:column; gap:12px;">
+              <div id="holoCard" class="holo-card">
+                <div class="laser-bar"></div>
+                <div class="between" style="position:relative; z-index:2;">
+                  <div>
+                    <div id="holoCarrierBadge" class="mono" style="font-size:12px; font-weight:900; letter-spacing:0.1em; color:#fcd34d;">VIETTEL TELECOM</div>
+                    <div class="small">Thẻ Cào Điện Tử • SHA-256 Anti-Replay</div>
+                  </div>
+                  <span id="holoDenomBadge" class="pill mono" style="color:#6ee7b7;">250.000đ → 1.000💎</span>
+                </div>
+                <div class="glass-sm" style="position:relative; z-index:2; padding:12px; margin:12px 0;">
+                  <div class="between small"><span>SERI</span><strong id="holoSerialPreview" class="mono" style="color:#fff;">•••• •••• ••••</strong></div>
+                  <div class="between small" style="margin-top:4px;"><span>MÃ THẺ / PIN</span><strong id="holoPinPreview" class="mono" style="color:#fcd34d;">•••• •••• ••••</strong></div>
+                </div>
+                <div class="between small" style="position:relative; z-index:2;">
+                  <span id="holoStatusText" style="color:#6ee7b7; font-weight:700;">Sẵn sàng quét laser</span>
+                  <span class="mono">HASH LOCKED</span>
+                </div>
+              </div>
+
+              <div class="glass-sm" style="padding:14px; display:flex; flex-direction:column; gap:8px;">
+                <div class="between">
+                  <strong style="font-size:12px; color:#6ee7b7;">Biên Lai &amp; Key Mới Nhất</strong>
+                  <button type="button" id="downloadReceiptBtn" class="btn" style="padding:5px 10px;">Tải .TXT</button>
+                </div>
+                <div id="receiptKeyText" class="mono small" style="color:#fcd34d; word-break:break-all;">Chưa có giao dịch thẻ.</div>
+                <input id="receiptLinkInput" class="input mono" type="text" readonly placeholder="URL ?link= đồng bộ..." style="font-size:11px; color:#bae6fd;" />
+              </div>
+            </div>
+
+            <div class="glass-sm" style="padding:18px; display:flex; flex-direction:column; gap:14px;">
+              <div class="grid-4">
+                <button type="button" data-carrier="VIETTEL" class="carrier-btn btn">Viettel</button>
+                <button type="button" data-carrier="MOBIFONE" class="carrier-btn btn">Mobifone</button>
+                <button type="button" data-carrier="VINAPHONE" class="carrier-btn btn">Vinaphone</button>
+                <button type="button" data-carrier="VIETNAMOBILE" class="carrier-btn btn">Vietnamobile</button>
+              </div>
+              <div class="grid-4">
+                <button type="button" data-denom="10000"  class="denom-btn glass-sm" style="padding:10px; text-align:left;"><div><strong>10.000đ</strong></div><div class="mono small" style="color:#7dd3fc;">40💎</div></button>
+                <button type="button" data-denom="50000"  class="denom-btn glass-sm" style="padding:10px; text-align:left;"><div><strong>50.000đ</strong></div><div class="mono small" style="color:#7dd3fc;">200💎</div></button>
+                <button type="button" data-denom="100000" class="denom-btn glass-sm" style="padding:10px; text-align:left;"><div><strong>100.000đ</strong></div><div class="mono small" style="color:#7dd3fc;">400💎</div></button>
+                <button type="button" data-denom="250000" class="denom-btn glass-sm" style="padding:10px; text-align:left;"><div><strong>250.000đ</strong></div><div class="mono small" style="color:#7dd3fc;">1.000💎</div></button>
+              </div>
+              <div class="grid-2">
+                <div>
+                  <label class="small" for="cardSerialInput">Số Seri thẻ (10–16 số, chấp nhận dấu cách/gạch)</label>
+                  <input id="cardSerialInput" class="input mono" type="text" placeholder="VD: 1000-4928-1736-54" style="margin-top:4px;" />
+                </div>
+                <div>
+                  <label class="small" for="cardPinInput">Mã thẻ / PIN (11–15 số, sẽ băm SHA-256)</label>
+                  <input id="cardPinInput" class="input mono" type="text" placeholder="VD: 4192 8374 6510 29" style="margin-top:4px;" />
+                </div>
+              </div>
+              <div id="cardFeedback" class="small" aria-live="polite"></div>
+              <div class="row">
+                <button type="button" id="redeemCardBtn" class="btn btn-grad" style="flex:1; padding:13px 18px;">⚡ Quét Thẻ &amp; Nạp Kim Cương 💎</button>
+                <button type="button" id="sampleCardBtn" class="btn" style="padding:13px 16px;">🎲 Thẻ mẫu chưa dùng</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Kho Mã Đã Khóa (SHA-256) -->
+          <div class="glass-sm" style="padding:14px; display:flex; flex-direction:column; gap:10px; border-color:rgba(251,113,133,0.35);">
+            <div class="between">
+              <div>
+                <strong style="font-size:13px; color:#fecdd3;">🔐 Kho Mã Đã Khóa (SHA-256) — Không Lưu Mã Thô</strong>
+                <div class="small">Thử nhập lại cùng seri hoặc mã thẻ (kể cả thêm dấu cách/gạch ngang) để kiểm tra hệ thống từ chối nạp trùng.</div>
+              </div>
+              <span id="lockedHashCountBadge" class="pill mono" style="color:#fda4af; border-color:rgba(251,113,133,0.45);">0 mã đã khóa</span>
+            </div>
+            <div class="scroll-y" style="max-height:180px;">
+              <table>
+                <thead><tr><th>Thời gian</th><th>Nhà mạng</th><th>Mệnh giá</th><th>Seri Hash</th><th>Code Hash (SHA-256)</th><th>Trạng thái</th></tr></thead>
+                <tbody id="lockedHashBody" class="mono"></tbody>
+              </table>
+            </div>
+          </div>
+
+          <div class="glass-sm scroll-y" style="max-height:200px;">
+            <table>
+              <thead><tr><th>Thời gian</th><th>Bậc Key</th><th>Nhà mạng</th><th>Giá bậc</th><th>Dư → 💎</th><th>Key</th></tr></thead>
+              <tbody id="tierHistoryBody" class="mono"></tbody>
+            </table>
+          </div>
+
+          <div style="border-top:1px solid var(--border); padding-top:16px; display:flex; flex-direction:column; gap:12px;">
+            <div class="between">
+              <div>
+                <h3 style="margin:0; font-size:15px; color:#fff;">✨ Kho Pháo Hoa Đẹp &amp; Hiếm (1💎 – 10💎)</h3>
+                <div class="small">Mở khóa vĩnh viễn cho kho Client. Càng đẹp càng hiếm càng đắt.</div>
+              </div>
+              <span id="rareOwnedBadge" class="pill mono" style="color:#6ee7b7;">Đã mở: 0/12</span>
+            </div>
+            <div id="rareShopGrid" class="grid-4"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- PORTAL 3: GET KEY -->
+      <section id="portal-getkey" class="hidden" style="display:flex; flex-direction:column; gap:14px;">
+        <div class="glass" style="padding:20px; display:flex; flex-direction:column; gap:16px;">
+          <div class="between">
+            <div>
+              <div class="mono small" style="color:#7dd3fc;">CLIENT KEY ACTIVATION &amp; BUNDLE SYNC</div>
+              <h2 style="margin:4px 0; font-size:20px;">Web Get Key (2h • 4h • 6h • 8h • 10h • 12h • 24h • 48h • 90h • Vĩnh Viễn ∞)</h2>
+              <p class="muted" style="margin:0;">Kích hoạt Key vào kho Client, thử mã Demo Offline (có nút xóa demo), hoặc nhập/xuất gói ký số <span class="mono" style="color:#6ee7b7;">FPS1...</span> / <span class="mono" style="color:#fcd34d;">?link=</span>.</p>
+            </div>
+            <button type="button" id="clearDemoKeysBtn" class="btn btn-rose">🧹 Xóa Demo Keys</button>
+          </div>
+          <div class="grid-2">
+            <div class="glass-sm" style="padding:14px; display:flex; flex-direction:column; gap:10px;">
+              <strong style="font-size:12px; color:#6ee7b7;">Kích hoạt Key</strong>
+              <div class="row">
+                <input id="getKeyInput" class="input mono" type="text" placeholder="FPS12H-DEMO-2026-A1 hoặc FPSPERM-..." style="flex:1; text-transform:uppercase;" />
+                <button type="button" id="activateKeyBtn" class="btn btn-emerald">Kích hoạt</button>
+              </div>
+              <div class="row small">
+                <span>Demo Offline:</span>
+                <button type="button" data-demo="FPS12H-DEMO-2026-A1" class="demo-key-btn btn" style="padding:3px 8px; color:#7dd3fc;">12H Demo</button>
+                <button type="button" data-demo="FPS90H-DEMO-2026-7D" class="demo-key-btn btn" style="padding:3px 8px; color:#fcd34d;">90H Demo</button>
+                <button type="button" data-demo="FPSPERM-DEMO-VIP-99" class="demo-key-btn btn" style="padding:3px 8px; color:#6ee7b7;">Vĩnh viễn ∞</button>
+              </div>
+            </div>
+            <div class="glass-sm" style="padding:14px; display:flex; flex-direction:column; gap:10px;">
+              <strong style="font-size:12px; color:#7dd3fc;">Nhập / Xuất gói ký số FPS1... hoặc URL ?link=</strong>
+              <div class="row">
+                <input id="bundleImportInput" class="input mono" type="text" placeholder="FPS1.payload.sig hoặc ?link=..." style="flex:1;" />
+                <button type="button" id="importBundleBtn" class="btn btn-sky">Nạp gói</button>
+                <button type="button" id="exportBundleBtn" class="btn btn-amber">Xuất link</button>
+              </div>
+            </div>
+          </div>
+          <div class="glass-sm scroll-y" style="max-height:320px;">
+            <table>
+              <thead><tr><th>Key</th><th>Bậc / Mode</th><th>Trạng thái</th><th>Còn lại</th><th style="text-align:right;">Dùng</th></tr></thead>
+              <tbody id="getKeyTableBody" class="mono"></tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- PORTAL 4: THỐNG KÊ -->
+      <section id="portal-stats" class="hidden" style="display:flex; flex-direction:column; gap:14px;">
+        <div class="grid-4">
+          <div class="glass" style="padding:16px;"><div class="small">Key hoạt động</div><div id="kpiActiveKeys" class="mono" style="font-size:24px; font-weight:900; color:#6ee7b7; margin-top:4px;">0</div><div id="kpiPermKeys" class="small">0 vĩnh viễn ∞ • 0 theo giờ</div></div>
+          <div class="glass" style="padding:16px;"><div class="small">Doanh thu Thẻ Việt</div><div id="kpiRevenue" class="mono" style="font-size:24px; font-weight:900; color:#7dd3fc; margin-top:4px;">0đ</div><div id="kpiGemsMinted" class="small">0💎 đã nạp • 0 hash đã khóa</div></div>
+          <div class="glass" style="padding:16px;"><div class="small">Lượt phóng / Hủy</div><div id="kpiLaunches" class="mono" style="font-size:24px; font-weight:900; color:#fcd34d; margin-top:4px;">0</div><div id="kpiAborts" class="small" style="color:#fda4af;">0 lượt hủy / ngắt ngòi</div></div>
+          <div class="glass" style="padding:16px;"><div class="small">Hạng VIP &amp; Độ trễ TB</div><div id="kpiVipRank" class="mono" style="font-size:24px; font-weight:900; color:#fcd34d; margin-top:4px;">VIP 0</div><div id="kpiLatency" class="small">0ms • Tích lũy 0💎</div></div>
+        </div>
+
+        <div class="grid-3">
+          <div class="glass" style="padding:14px;"><div class="small" style="color:#fff; font-weight:700; margin-bottom:8px;">Phóng vs Hủy Theo Phiên</div><canvas id="chartLaunchAbort" height="160" style="width:100%; border-radius:12px; background:rgba(2,6,15,0.65);"></canvas></div>
+          <div class="glass" style="padding:14px;"><div class="small" style="color:#fff; font-weight:700; margin-bottom:8px;">Doanh Thu Thẻ Việt (đ)</div><canvas id="chartRevenue" height="160" style="width:100%; border-radius:12px; background:rgba(2,6,15,0.65);"></canvas></div>
+          <div class="glass" style="padding:14px;"><div class="small" style="color:#fff; font-weight:700; margin-bottom:8px;">Kim Cương Cấp vs Chi Tiêu</div><canvas id="chartGems" height="160" style="width:100%; border-radius:12px; background:rgba(2,6,15,0.65);"></canvas></div>
+        </div>
+
+        <div class="glass" style="padding:16px; display:flex; flex-direction:column; gap:10px;">
+          <div class="between">
+            <strong style="font-size:14px;">Nhật Ký Kiểm Toán (Audit Log)</strong>
+            <div class="row">
+              <select id="auditFilterSelect" style="width:auto;">
+                <option value="ALL">Tất cả</option>
+                <option value="CARD">CARD</option>
+                <option value="KEYBUY">KEYBUY</option>
+                <option value="GEM">GEM</option>
+                <option value="LAUNCH">LAUNCH</option>
+                <option value="ABORT">ABORT</option>
+                <option value="ARCADE">ARCADE</option>
+              </select>
+              <button type="button" id="exportJsonBtn" class="btn btn-sky">JSON</button>
+              <button type="button" id="exportCsvBtn" class="btn btn-emerald">CSV</button>
+            </div>
+          </div>
+          <div id="auditLogList" class="glass-sm scroll-y mono" style="max-height:240px; padding:12px; font-size:12px;"></div>
+        </div>
+      </section>
+
+      <!-- PORTAL 5: ADMIN STUDIO (MẬT KHẨU ĐƯỢC CHE KÍN HOÀN TOÀN) -->
+      <section id="portal-admin" class="hidden" style="display:flex; flex-direction:column; gap:14px;">
+        <div id="adminLoginCard" class="glass" style="padding:28px; max-width:460px; width:100%; margin:12px auto; display:flex; flex-direction:column; gap:14px;">
+          <div style="text-align:center;">
+            <div style="font-size:32px;">🛡️</div>
+            <h2 style="margin:6px 0 4px;">Admin Studio 🔒</h2>
+            <div class="muted">Khu vực quản trị bảo mật • Xác thực SHA-256 (WebCrypto / Pure-JS Fallback).</div>
+          </div>
+          <div style="position:relative; display:flex; align-items:center;">
+            <input id="adminPassInput" class="input mono" type="password" autocomplete="current-password" placeholder="Nhập mật khẩu quản trị" style="padding-right:76px;" />
+            <button type="button" id="toggleAdminPassBtn" class="btn" style="position:absolute; right:6px; padding:6px 10px; color:#fcd34d;">Hiện</button>
+          </div>
+          <div id="adminAuthErr" class="err-text hidden" style="text-align:center;" aria-live="polite"></div>
+          <div id="adminEngineLabel" class="mono small" style="text-align:center; color:#6ee7b7;"></div>
+          <button type="button" id="adminLoginBtn" class="btn btn-amber" style="padding:12px;">Mở khóa Admin Studio</button>
+        </div>
+
+        <div id="adminPanel" class="hidden glass" style="padding:20px; display:flex; flex-direction:column; gap:18px;">
+          <div class="between" style="border-bottom:1px solid var(--border); padding-bottom:12px;">
+            <div>
+              <h2 style="margin:0; font-size:18px;">Admin Studio — Quản Trị Bậc Giá, Key, Mã Thẻ SHA-256 &amp; VIP</h2>
+              <div class="muted">Chỉnh giá 10 bậc key, cấp/gia hạn/thu hồi key, quản lý kho hash thẻ đã khóa &amp; ghi đè vật lý 100 kiểu.</div>
+            </div>
+            <div class="row">
+              <button type="button" id="adminSyncBundleBtn" class="btn btn-sky">Ký &amp; Đồng Bộ</button>
+              <button type="button" id="adminLogoutBtn" class="btn btn-rose">🔒 Khóa &amp; Đăng xuất</button>
+            </div>
+          </div>
+
+          <div class="glass-sm" style="padding:14px; display:flex; flex-direction:column; gap:12px;">
+            <div class="between">
+              <strong style="font-size:13px; color:#fcd34d;">Chỉnh Giá 10 Bậc Key (đồng bộ trực tiếp sang Shop)</strong>
+              <button type="button" id="adminSaveTiersBtn" class="btn btn-amber">💾 Lưu Bậc Giá</button>
+            </div>
+            <div id="adminTierEditorGrid" class="grid-5"></div>
+
+            <div class="grid-4" style="align-items:end; padding-top:8px; border-top:1px solid rgba(148,163,184,0.14);">
+              <div>
+                <label class="small">Chọn bậc phát hành Key</label>
+                <select id="adminKeyTierSelect" class="mono"></select>
+              </div>
+              <div><label class="small">Số lượng</label><input id="adminKeyCountInput" class="input mono" type="number" min="1" max="20" value="2" /></div>
+              <div>
+                <label class="small">Ghi đè VIP (auto hoặc 1–10)</label>
+                <select id="adminVipOverrideSelect" class="mono">
+                  <option value="auto">Tự động theo 💎</option>
+                  <option value="1">VIP 1 (4💎)</option><option value="2">VIP 2 (10💎)</option><option value="3">VIP 3 (20💎)</option>
+                  <option value="4">VIP 4 (35💎)</option><option value="5">VIP 5 (55💎)</option><option value="6">VIP 6 (80💎)</option>
+                  <option value="7">VIP 7 (115💎)</option><option value="8">VIP 8 (160💎)</option><option value="9">VIP 9 (220💎)</option>
+                  <option value="10">VIP 10 (300💎)</option>
+                </select>
+              </div>
+              <div class="row">
+                <button type="button" id="adminGenKeysBtn" class="btn btn-emerald" style="flex:1;">+ Phát Key</button>
+                <button type="button" id="adminGrantGemsBtn" class="btn btn-sky" style="flex:1;">+20💎</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="grid-2">
+            <div class="glass-sm scroll-y" style="max-height:280px;">
+              <table>
+                <thead><tr><th>Key</th><th>Bậc</th><th>Trạng thái</th><th style="text-align:right;">Thao tác</th></tr></thead>
+                <tbody id="adminKeyBody" class="mono"></tbody>
+              </table>
+            </div>
+            <div class="glass-sm scroll-y" style="max-height:280px;">
+              <table>
+                <thead><tr><th>Nhà mạng</th><th>Code Hash</th><th>Giá trị</th><th style="text-align:right;">Audit</th></tr></thead>
+                <tbody id="adminCardBody" class="mono"></tbody>
+              </table>
+            </div>
+          </div>
+
+          <div class="glass-sm" style="padding:14px; display:flex; flex-direction:column; gap:10px;">
+            <strong style="font-size:13px; color:#6ee7b7;">Studio Editor — Ghi Đè Vật Lý 100 Kiểu</strong>
+            <div class="grid-4" style="align-items:end;">
+              <div><label class="small">Kiểu (1–100)</label><input id="studioStyleIdInput" class="input mono" type="number" min="1" max="100" value="1" /></div>
+              <div><label class="small">Hue (0–360)</label><input id="studioHueInput" class="input mono" type="number" min="0" max="360" value="45" /></div>
+              <div><label class="small">Tốc độ (0.5–2.2)</label><input id="studioSpeedInput" class="input mono" type="number" step="0.1" min="0.5" max="2.2" value="1.2" /></div>
+              <button type="button" id="studioSaveBtn" class="btn btn-emerald">Lưu Override</button>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script>
+    (() => {
+      "use strict";
+
+      // Chỉ lưu mã băm SHA-256 của mật khẩu quản trị (không lộ chuỗi gốc ở UI)
+      const ADMIN_PASS_HASH = "e47972947f7510a239cb8a60e2a4a782f9d604480b7d1ff65c96154b86a377f6";
+      const CARD_SALT = "FPS_CARD_HASH_SALT_2026_V9";
+      const BUNDLE_SALT = "FPS_SUITE_2026_V9";
+      const TTL_12H = 12 * 3600 * 1000;
+      const TTL_1W = 7 * 24 * 3600 * 1000;
+
+      const DEFAULT_TIERS = [
+        { id: "perm", label: "Vĩnh viễn (∞)", mode: "permanent", hours: null, price: 250000 },
+        { id: "90h",  label: "90 tiếng",      mode: "hours",     hours: 90,   price: 180000 },
+        { id: "48h",  label: "48 tiếng",      mode: "hours",     hours: 48,   price: 120000 },
+        { id: "24h",  label: "24 tiếng",      mode: "hours",     hours: 24,   price: 75000  },
+        { id: "12h",  label: "12 tiếng",      mode: "hours",     hours: 12,   price: 45000  },
+        { id: "10h",  label: "10 tiếng",      mode: "hours",     hours: 10,   price: 38000  },
+        { id: "8h",   label: "8 tiếng",       mode: "hours",     hours: 8,    price: 30000  },
+        { id: "6h",   label: "6 tiếng",       mode: "hours",     hours: 6,    price: 22000  },
+        { id: "4h",   label: "4 tiếng",       mode: "hours",     hours: 4,    price: 15000  },
+        { id: "2h",   label: "2 tiếng",       mode: "hours",     hours: 2,    price: 8000   }
+      ];
+
+      const STORE_KEYS = {
+        keys: "fps9_keys_v1",
+        session: "fps9_session_v1",
+        gems: "fps9_gems_v1",
+        usedCards: "fps9_used_card_hashes_v1",
+        tierHistory: "fps9_tier_history_v1",
+        tiers: "fps9_tiers_v1",
+        ownedRare: "fps9_owned_rare_v1",
+        overrides: "fps9_overrides_v1",
+        audit: "fps9_audit_v1",
+        bundle: "fps9_bundle_v1",
+        vipXp: "fps9_vip_xp_v1",
+        vipOverride: "fps9_vip_override_v1"
+      };
+
+      const CARRIER_THEMES = {
+        VIETTEL:      { label: "VIETTEL TELECOM",  accent: "#fb7185", grad: "linear-gradient(135deg,#2b0915 0%,#7f1d1d 55%,#090d16 100%)" },
+        MOBIFONE:     { label: "MOBIFONE VN",      accent: "#38bdf8", grad: "linear-gradient(135deg,#082038 0%,#0369a1 55%,#090d16 100%)" },
+        VINAPHONE:    { label: "VINAPHONE VNPT",   accent: "#60a5fa", grad: "linear-gradient(135deg,#0b1c48 0%,#1d4ed8 55%,#090d16 100%)" },
+        VIETNAMOBILE: { label: "VIETNAMOBILE",     accent: "#fb923c", grad: "linear-gradient(135deg,#331606 0%,#c2410c 55%,#090d16 100%)" }
+      };
+
+      const RARE_ITEMS = [
+        { styleId: 7,  gems: 1,  tier: "Hiếm • 1💎",       note: "Hoa cúc viền ngọc lam." },
+        { styleId: 14, gems: 2,  tier: "Hiếm • 2💎",       note: "Nhẫn sao xoay đa tầng." },
+        { styleId: 21, gems: 3,  tier: "Quý • 3💎",        note: "Liễu vàng kim tuyến rủ." },
+        { styleId: 28, gems: 4,  tier: "Quý • 4💎",        note: "Chớp lễ hội 3 nhịp." },
+        { styleId: 35, gems: 5,  tier: "Sử Thi • 5💎",     note: "Bão xoáy ngân hà." },
+        { styleId: 42, gems: 6,  tier: "Sử Thi • 6💎",     note: "Vương miện hoàng gia." },
+        { styleId: 49, gems: 7,  tier: "Huyền Thoại • 7💎", note: "Thác sao rơi mặt nước." },
+        { styleId: 56, gems: 8,  tier: "Huyền Thoại • 8💎", note: "BQP Đại Lễ 3 tầng." },
+        { styleId: 63, gems: 8,  tier: "Huyền Thoại • 8💎", note: "Cầu lửa hồng ngọc." },
+        { styleId: 77, gems: 9,  tier: "Thần Thoại • 9💎",  note: "Rồng lửa quét ngang." },
+        { styleId: 88, gems: 10, tier: "Cực Phẩm • 10💎",  note: "Thiên hà nở rộ toàn trời." },
+        { styleId: 99, gems: 10, tier: "Cực Phẩm • 10💎",  note: "Siêu tân tinh BQP Finale." }
+      ];
+      const RARE_MAP = new Map(RARE_ITEMS.map(r => [r.styleId, r]));
+
+      const VIP_TIERS = [
+        { level: 1,  reqGems: 4,   name: "Đồng VIP",      bonusPct: 5,  extraHours: 1,  comboMult: 1.15 },
+        { level: 2,  reqGems: 10,  name: "Bạc VIP",       bonusPct: 10, extraHours: 2,  comboMult: 1.30 },
+        { level: 3,  reqGems: 20,  name: "Vàng VIP",      bonusPct: 15, extraHours: 3,  comboMult: 1.45 },
+        { level: 4,  reqGems: 35,  name: "Bạch Kim VIP",  bonusPct: 20, extraHours: 4,  comboMult: 1.60 },
+        { level: 5,  reqGems: 55,  name: "Ngọc Lục VIP",  bonusPct: 25, extraHours: 6,  comboMult: 1.80 },
+        { level: 6,  reqGems: 80,  name: "Hồng Ngọc VIP", bonusPct: 30, extraHours: 8,  comboMult: 2.00 },
+        { level: 7,  reqGems: 115, name: "Lam Ngọc VIP",  bonusPct: 35, extraHours: 10, comboMult: 2.25 },
+        { level: 8,  reqGems: 160, name: "Huyền Vũ VIP",  bonusPct: 40, extraHours: 12, comboMult: 2.50 },
+        { level: 9,  reqGems: 220, name: "Phượng Hoàng",  bonusPct: 45, extraHours: 18, comboMult: 2.80 },
+        { level: 10, reqGems: 300, name: "Đế Vương VIP",  bonusPct: 50, extraHours: 24, comboMult: 3.20 }
+      ];
+
+      // Sandbox-safe storage with in-memory fallback
+      const memStore = new Map();
+      let storageMode = "memory";
+      function detectStorage() {
+        try {
+          const k = "__fps9_probe__";
+          window.localStorage.setItem(k, "1");
+          window.localStorage.removeItem(k);
+          storageMode = "localStorage";
+        } catch (_) { storageMode = "memory"; }
+        document.getElementById("storageBadge").textContent = `STORAGE: ${storageMode.toUpperCase()}`;
+      }
+      function readStore(key, fallback) {
+        try {
+          if (storageMode === "localStorage") {
+            const raw = window.localStorage.getItem(key);
+            if (raw !== null) return JSON.parse(raw);
+          }
+        } catch (_) {}
+        if (!memStore.has(key)) return fallback;
+        try { return JSON.parse(memStore.get(key)); } catch (_) { return fallback; }
+      }
+      function writeStore(key, val) {
+        const s = JSON.stringify(val);
+        memStore.set(key, s);
+        try { if (storageMode === "localStorage") window.localStorage.setItem(key, s); } catch (_) {}
+      }
+
+      function toast(msg, tone = "info") {
+        const host = document.getElementById("toastHost");
+        const el = document.createElement("div");
+        el.className = "toast";
+        if (tone === "ok") el.style.borderColor = "rgba(52,211,153,0.75)", el.style.color = "#a7f3d0";
+        if (tone === "err") el.style.borderColor = "rgba(251,113,133,0.75)", el.style.color = "#fecdd3";
+        el.textContent = msg;
+        host.appendChild(el);
+        setTimeout(() => el.remove(), 2700);
+      }
+      function fmtHMS(ms) {
+        const s = Math.max(0, Math.floor(ms / 1000));
+        return `${String(Math.floor(s / 3600)).padStart(2, "0")}:${String(Math.floor((s % 3600) / 60)).padStart(2, "0")}:${String(s % 60).padStart(2, "0")}`;
+      }
+      function fmtVnd(n) { return `${Number(n || 0).toLocaleString("vi-VN")}đ`; }
+      function shortHash(h) { return h && h.length > 12 ? `${h.slice(0, 6)}...${h.slice(-4)}` : (h || "—"); }
+
+      function getTiers() {
+        const saved = readStore(STORE_KEYS.tiers, null);
+        if (!Array.isArray(saved) || saved.length !== DEFAULT_TIERS.length) return DEFAULT_TIERS.map(t => ({ ...t }));
+        return saved.map((t, i) => ({
+          id: t.id || DEFAULT_TIERS[i].id,
+          label: t.label || DEFAULT_TIERS[i].label,
+          mode: t.mode || DEFAULT_TIERS[i].mode,
+          hours: t.hours === null ? null : Number(t.hours || DEFAULT_TIERS[i].hours || 12),
+          price: Math.max(1000, Number(t.price || DEFAULT_TIERS[i].price))
+        }));
+      }
+
+      // SHA-256 (WebCrypto + Pure-JS fallback)
+      function sha256PureJS(ascii) {
+        function rr(v, a) { return (v >>> a) | (v << (32 - a)); }
+        const pow = Math.pow, maxW = pow(2, 32);
+        const words = [], lenBits = ascii.length * 8;
+        let h = sha256PureJS.h = sha256PureJS.h || [];
+        const k = sha256PureJS.k = sha256PureJS.k || [];
+        let pc = k.length;
+        const comp = {};
+        for (let c = 2; pc < 64; c++) {
+          if (!comp[c]) {
+            for (let i = 0; i < 313; i += c) comp[i] = c;
+            h[pc] = (pow(c, 0.5) * maxW) | 0; k[pc++] = (pow(c, 1 / 3) * maxW) | 0;
+          }
+        }
+        ascii += "\x80";
+        while (ascii.length % 64 - 56) ascii += "\x00";
+        for (let i = 0; i < ascii.length; i++) words[i >> 2] |= ascii.charCodeAt(i) << ((3 - i) % 4) * 8;
+        words[words.length] = (lenBits / maxW) | 0; words[words.length] = lenBits;
+        for (let j = 0; j < words.length;) {
+          const w = words.slice(j, j += 16), oh = h.slice(0);
+          for (let i = 0; i < 64; i++) {
+            const w15 = w[i - 15], w2 = w[i - 2], a = h[0], e = h[4];
+            const t1 = h[7] + (rr(e,6)^rr(e,11)^rr(e,25)) + ((e&h[5])^((~e)&h[6])) + k[i] +
+              (w[i] = i < 16 ? w[i] : (w[i-16] + (rr(w15,7)^rr(w15,18)^(w15>>>3)) + w[i-7] + (rr(w2,17)^rr(w2,19)^(w2>>>10))) | 0);
+            const t2 = (rr(a,2)^rr(a,13)^rr(a,22)) + ((a&h[1])^(a&h[2])^(h[1]&h[2]));
+            h = [(t1 + t2) | 0].concat(h); h[4] = (h[4] + t1) | 0; h.pop();
+          }
+          for (let i = 0; i < 8; i++) h[i] = (h[i] + oh[i]) | 0;
+        }
+        let out = "";
+        for (let i = 0; i < 8; i++) for (let j = 3; j + 1; j--) { const b = (h[i] >> (j * 8)) & 255; out += (b < 16 ? "0" : "") + b.toString(16); }
+        sha256PureJS.h = undefined; return out;
+      }
+      async function sha256Hex(str) {
+        const s = String(str);
+        try {
+          if (window.crypto && window.crypto.subtle && typeof TextEncoder !== "undefined") {
+            const buf = await window.crypto.subtle.digest("SHA-256", new TextEncoder().encode(s));
+            return Array.from(new Uint8Array(buf)).map(b => b.toString(16).padStart(2, "0")).join("");
+          }
+        } catch (_) {}
+        return sha256PureJS(unescape(encodeURIComponent(s)));
+      }
+      function randBytes(len) {
+        const out = new Uint8Array(len);
+        if (window.crypto && window.crypto.getRandomValues) window.crypto.getRandomValues(out);
+        else for (let i = 0; i < len; i++) out[i] = Math.floor(Math.random() * 256);
+        return out;
+      }
+      function genKeyCode(tier) {
+        const alpha = "ABCDEFGHJKLMNPQRSTUVWXYZ23456789";
+        const b = randBytes(12);
+        const seg = (o) => Array.from({ length: 4 }, (_, i) => alpha[b[o + i] % alpha.length]).join("");
+        const prefix = tier.mode === "permanent" ? "FPSPERM" : `FPS${tier.hours || 12}H`;
+        return `${prefix}-${seg(0)}-${seg(4)}-${seg(8)}`;
+      }
+      function toB64Url(str) {
+        const bytes = new TextEncoder().encode(str);
+        let bin = ""; bytes.forEach(c => { bin += String.fromCharCode(c); });
+        return btoa(bin).replace(/\+/g, "-").replace(/\//g, "_").replace(/=+$/, "");
+      }
+      function fromB64Url(b64) {
+        const norm = b64.replace(/-/g, "+").replace(/_/g, "/");
+        const pad = norm.length % 4 ? "=".repeat(4 - (norm.length % 4)) : "";
+        const bin = atob(norm + pad);
+        const bytes = new Uint8Array(bin.length);
+        for (let i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
+        return new TextDecoder().decode(bytes);
+      }
+      async function signBundle(keys) {
+        const enc = toB64Url(JSON.stringify({ v: 9, ts: Date.now(), keys }));
+        const sig = (await sha256Hex(`${BUNDLE_SALT}.${enc}`)).slice(0, 24);
+        const token = `FPS1.${enc}.${sig}`;
+        writeStore(STORE_KEYS.bundle, token);
+        return token;
+      }
+      async function importBundleToken(raw) {
+        let token = String(raw || "").trim();
+        if (token.includes("link=")) {
+          const m = token.match(/[?&]link=([^&#]+)/);
+          if (m) token = decodeURIComponent(m[1]);
+        }
+        const parts = token.split(".");
+        if (parts.length !== 3 || parts[0] !== "FPS1") throw new Error("Gói FPS1 không hợp lệ.");
+        const [, enc, sig] = parts;
+        if (sig !== (await sha256Hex(`${BUNDLE_SALT}.${enc}`)).slice(0, 24)) throw new Error("Chữ ký gói không khớp.");
+        const parsed = JSON.parse(fromB64Url(enc));
+        const incoming = Array.isArray(parsed.keys) ? parsed.keys : [];
+        const map = new Map(readStore(STORE_KEYS.keys, []).map(k => [k.code, k]));
+        for (const k of incoming) if (k && k.code) map.set(String(k.code).toUpperCase(), { ...k, code: String(k.code).toUpperCase() });
+        writeStore(STORE_KEYS.keys, Array.from(map.values()));
+        return incoming.length;
+      }
+
+      // VIP, Gems & Key Helpers
+      function getVipXp() { return Math.max(0, Math.floor(Number(readStore(STORE_KEYS.vipXp, 0)) || 0)); }
+      function addVipXp(n) { const v = Math.max(0, getVipXp() + Math.floor(Number(n) || 0)); writeStore(STORE_KEYS.vipXp, v); return v; }
+      function computeVip() {
+        const xp = getVipXp(), ov = readStore(STORE_KEYS.vipOverride, "auto");
+        let autoLv = 0; for (const t of VIP_TIERS) if (xp >= t.reqGems) autoLv = t.level;
+        const level = ov === "auto" ? autoLv : Math.min(10, Math.max(0, Number(ov) || 0));
+        const tier = VIP_TIERS.find(t => t.level === level) || null;
+        const next = VIP_TIERS.find(t => t.level === level + 1) || null;
+        const prev = tier ? tier.reqGems : 0;
+        const pct = next ? Math.max(0, Math.min(100, ((xp - prev) / Math.max(1, next.reqGems - prev)) * 100)) : 100;
+        return { xp, level, tier, next, pct, bonusPct: tier ? tier.bonusPct : 0, extraHours: tier ? tier.extraHours : 0, comboMult: tier ? tier.comboMult : 1.0 };
+      }
+      function getGems() { return Math.max(0, Math.floor(Number(readStore(STORE_KEYS.gems, 0)) || 0)); }
+      function setGems(v) {
+        const n = Math.max(0, Math.floor(Number(v) || 0));
+        writeStore(STORE_KEYS.gems, n);
+        document.getElementById("gemBadge").textContent = `💎 ${n}`;
+        document.getElementById("shopGemCounter").textContent = `💎 ${n}`;
+      }
+      function getOwnedRare() { return new Set(readStore(STORE_KEYS.ownedRare, [])); }
+      function recordAudit(type, detail, latencyMs = 0) {
+        const logs = readStore(STORE_KEYS.audit, []);
+        logs.unshift({ type, detail, latencyMs, time: new Date().toLocaleTimeString("vi-VN", { hour12: false }) });
+        writeStore(STORE_KEYS.audit, logs.slice(0, 250));
+      }
+      function createKeyRecord(tier, source = "CARD-TIER", fixedCode = null) {
+        const isPerm = tier.mode === "permanent";
+        const extraMs = isPerm ? 0 : computeVip().extraHours * 3600 * 1000;
+        return {
+          code: (fixedCode || genKeyCode(tier)).toUpperCase(),
+          tierId: tier.id,
+          tierLabel: tier.label,
+          durationMode: isPerm ? "permanent" : "hours",
+          durationHours: isPerm ? null : tier.hours,
+          expiresAt: isPerm ? null : (Date.now() + (tier.hours || 12) * 3600 * 1000 + extraMs),
+          issuedAt: Date.now(),
+          issuedBy: source,
+          revoked: false
+        };
+      }
+      function isKeyActive(rec, now = Date.now()) {
+        if (!rec || rec.revoked) return false;
+        if (rec.durationMode === "permanent" || rec.expiresAt === null) return true;
+        return Number(rec.expiresAt) > now;
+      }
+      function isKeyUnlocked() {
+        const sess = readStore(STORE_KEYS.session, null);
+        if (!sess || !sess.code) return false;
+        const rec = readStore(STORE_KEYS.keys, []).find(k => k.code === sess.code);
+        if (!rec || rec.revoked) return false;
+        if (rec.durationMode === "permanent" || rec.expiresAt === null || sess.expiresAt === null) return true;
+        return Math.min(Number(sess.expiresAt), Number(rec.expiresAt)) > Date.now();
+      }
+
+      // Web Audio API Synthesis
+      let audioCtx = null, audioOn = true;
+      function ensureAudio() {
+        if (!audioOn) return null;
+        try {
+          if (!audioCtx) { const AC = window.AudioContext || window.webkitAudioContext; if (AC) audioCtx = new AC(); }
+          if (audioCtx && audioCtx.state === "suspended") audioCtx.resume();
+          return audioCtx;
+        } catch (_) { return null; }
+      }
+      function playSfx(kind) {
+        const ctx = ensureAudio(); if (!ctx) return; const t = ctx.currentTime;
+        if (kind === "spark" || kind === "scan") {
+          const osc = ctx.createOscillator(), g = ctx.createGain();
+          osc.type = "triangle"; osc.frequency.setValueAtTime(kind === "scan" ? 900 : 1650, t);
+          osc.frequency.exponentialRampToValueAtTime(kind === "scan" ? 1620 : 480, t + 0.12);
+          g.gain.setValueAtTime(0.06, t); g.gain.exponentialRampToValueAtTime(0.001, t + 0.13);
+          osc.connect(g).connect(ctx.destination); osc.start(t); osc.stop(t + 0.14);
+        } else if (kind === "boom") {
+          const len = Math.floor(ctx.sampleRate * 0.32), buf = ctx.createBuffer(1, len, ctx.sampleRate), d = buf.getChannelData(0);
+          for (let i = 0; i < len; i++) d[i] = (Math.random() * 2 - 1) * Math.pow(1 - i / len, 1.8);
+          const src = ctx.createBufferSource(), flt = ctx.createBiquadFilter(), g = ctx.createGain();
+          src.buffer = buf; flt.type = "lowpass"; flt.frequency.setValueAtTime(560, t); flt.frequency.exponentialRampToValueAtTime(85, t + 0.3);
+          g.gain.setValueAtTime(0.22, t); g.gain.exponentialRampToValueAtTime(0.001, t + 0.32);
+          src.connect(flt).connect(g).connect(ctx.destination); src.start(t);
+        } else if (kind === "abort") {
+          const len = Math.floor(ctx.sampleRate * 0.24), buf = ctx.createBuffer(1, len, ctx.sampleRate), d = buf.getChannelData(0);
+          for (let i = 0; i < len; i++) d[i] = (Math.random() * 2 - 1) * Math.pow(1 - i / len, 1.2);
+          const src = ctx.createBufferSource(), g = ctx.createGain();
+          src.buffer = buf; g.gain.setValueAtTime(0.11, t); g.gain.exponentialRampToValueAtTime(0.001, t + 0.24);
+          src.connect(g).connect(ctx.destination); src.start(t);
+        }
+      }
+
+      // 100 Firework Styles
+      const CATS = ["BQP", "HANABI", "WILLOW", "STROBE"];
+      const PREFIXES = ["Hoa Cúc BQP", "Nhẫn Sao", "Liễu Kim Tuyến", "Chớp Đại Lễ", "Cầu Lửa", "Thác Ngân Hà", "Vương Miện", "Bão Xoáy"];
+      function build100Styles() {
+        const ov = readStore(STORE_KEYS.overrides, {}), out = [];
+        for (let i = 1; i <= 100; i++) {
+          const o = ov[i] || {};
+          out.push({ id: i, code: `#${String(i).padStart(3, "0")}`, name: `${PREFIXES[i % PREFIXES.length]} ${i}`, cat: CATS[i % CATS.length], hue: typeof o.hue === "number" ? o.hue : (i * 37) % 360, speed: typeof o.speed === "number" ? o.speed : 1.0, rare: RARE_MAP.get(i) || null });
+        }
+        return out;
+      }
+
+      let selectedStyleId = 1, arcadeMode = "fireworks", arcadeScore = 0, lighterOn = false, shakeMag = 0;
+      let rackTubes = Array.from({ length: 30 }, (_, i) => ({ id: i, state: "ready" }));
+      let adminLoggedIn = false, selectedCarrier = "VIETTEL", selectedDenom = 250000, selectedTierId = "perm";
+
+      function getSelectedTier() {
+        const tiers = getTiers();
+        return tiers.find(t => t.id === selectedTierId) || tiers[0];
+      }
+
+      function renderTierGrid() {
+        const tiers = getTiers(), cur = getSelectedTier();
+        document.getElementById("tierCompareBadge").textContent = `Chọn: ${cur.label} • ${fmtVnd(cur.price)}`;
+        document.getElementById("tierGrid").innerHTML = tiers.map(t => `
+          <button type="button" data-tier="${t.id}" class="tier-card ${t.id === cur.id ? "active" : ""}">
+            <div class="between"><strong style="font-size:12px;color:#fff;">${t.label}</strong><span class="mono small" style="color:#fcd34d;">${t.mode === "permanent" ? "∞" : t.hours + "h"}</span></div>
+            <div class="mono" style="font-size:14px;font-weight:900;color:${t.id === cur.id ? "#6ee7b7" : "#7dd3fc"};">${fmtVnd(t.price)}</div>
+          </button>
+        `).join("");
+
+        const sel = document.getElementById("adminKeyTierSelect");
+        if (sel) sel.innerHTML = tiers.map(t => `<option value="${t.id}">${t.label} (${fmtVnd(t.price)})</option>`).join("");
+
+        const ed = document.getElementById("adminTierEditorGrid");
+        if (ed) ed.innerHTML = tiers.map(t => `
+          <div class="glass-sm" style="padding:8px;">
+            <div class="small" style="color:#fcd34d;font-weight:700;">${t.label}</div>
+            <input type="number" min="1000" step="1000" data-tier-price="${t.id}" class="input mono" value="${t.price}" style="margin-top:4px;padding:6px 8px;font-size:12px;" />
+          </div>
+        `).join("");
+      }
+
+      function renderTierHistory() {
+        const hist = readStore(STORE_KEYS.tierHistory, []);
+        document.getElementById("tierHistoryBody").innerHTML = hist.map(h => `
+          <tr>
+            <td>${h.time}</td>
+            <td style="color:#fcd34d;">${h.tierLabel}</td>
+            <td>${h.carrier}</td>
+            <td>${fmtVnd(h.price)}</td>
+            <td style="color:#7dd3fc;">+${h.bonusGems}💎</td>
+            <td style="color:#6ee7b7;">${h.code}</td>
+          </tr>
+        `).join("") || `<tr><td colspan="6" class="muted" style="text-align:center;">Chưa có lịch sử mua key theo bậc.</td></tr>`;
+      }
+
+      function renderLockedHashes() {
+        const used = readStore(STORE_KEYS.usedCards, []);
+        document.getElementById("lockedHashCountBadge").textContent = `${used.length} mã đã khóa`;
+        document.getElementById("lockedHashBody").innerHTML = used.map(c => `
+          <tr>
+            <td>${c.time || "—"}</td>
+            <td style="color:#fcd34d;">${c.carrier}</td>
+            <td>${fmtVnd(c.denom || 0)}</td>
+            <td class="muted">${shortHash(c.serialHash)}</td>
+            <td style="color:#7dd3fc;">${shortHash(c.codeHash)}</td>
+            <td><span class="pill" style="color:#fda4af;border-color:rgba(251,113,133,0.5);">ĐÃ KHÓA</span></td>
+          </tr>
+        `).join("") || `<tr><td colspan="6" class="muted" style="text-align:center;">Chưa có mã thẻ nào bị khóa SHA-256.</td></tr>`;
+      }
+
+      function syncVipUi() {
+        const v = computeVip(), tag = v.level > 0 ? `👑 VIP ${v.level}` : "VIP 0";
+        document.getElementById("vipBadge").textContent = tag;
+        document.getElementById("shopVipCounter").textContent = `${tag} • ${v.tier ? v.tier.name : "Tân Binh"}`;
+        document.getElementById("clientVipPerks").textContent = `${tag} • +${v.bonusPct}% 💎 • +${v.extraHours}h TTL • x${v.comboMult}`;
+        document.getElementById("vipTierTitle").textContent = v.level > 0 ? `👑 VIP ${v.level} — ${v.tier.name}` : "👑 VIP 0 — Tân Binh";
+        document.getElementById("vipXpLabel").textContent = v.next ? `Tích lũy: ${v.xp} / ${v.next.reqGems}💎 (VIP ${v.next.level})` : `Tích lũy: ${v.xp}💎 (MAX VIP 10)`;
+        document.getElementById("vipPerksSummary").textContent = `Bonus nạp: +${v.bonusPct}% • TTL Key: +${v.extraHours}h • Combo Arcade: x${v.comboMult}`;
+        document.getElementById("vipProgressBar").style.width = `${v.pct.toFixed(1)}%`;
+        document.getElementById("vipTierChips").innerHTML = VIP_TIERS.map(t => `<span class="pill" style="${v.level >= t.level ? "background:rgba(251,191,36,0.22);border-color:rgba(251,191,36,0.65);color:#fde68a;" : "opacity:0.55;"}">V${t.level}:${t.reqGems}💎</span>`).join("");
+        document.getElementById("arcadeScorePill").textContent = `Điểm: ${arcadeScore} (x${v.comboMult})`;
+      }
+
+      function syncSessionUi() {
+        const ok = isKeyUnlocked(), sess = readStore(STORE_KEYS.session, null);
+        const keyBadge = document.getElementById("keyBadge"), dot = document.getElementById("clientDot");
+        const lbl = document.getElementById("clientStateLabel"), keyLbl = document.getElementById("clientKeyLabel"), ttlLbl = document.getElementById("clientTtlLabel");
+        if (ok && sess) {
+          const rec = readStore(STORE_KEYS.keys, []).find(k => k.code === sess.code);
+          const isPerm = (rec && (rec.durationMode === "permanent" || rec.expiresAt === null)) || sess.expiresAt === null;
+          keyBadge.textContent = isPerm ? "KEY: VĨNH VIỄN ∞" : "KEY: ACTIVE"; keyBadge.style.color = "#a7f3d0";
+          dot.style.background = "#34d399"; lbl.textContent = isPerm ? "Đã mở khóa Vĩnh viễn ∞" : `Đã mở khóa (${rec ? rec.tierLabel : "hours"})`; lbl.style.color = "#6ee7b7";
+          keyLbl.textContent = sess.code;
+          ttlLbl.textContent = isPerm ? "VĨNH VIỄN ∞" : fmtHMS(Math.min(Number(sess.expiresAt), Number(rec ? rec.expiresAt : sess.expiresAt)) - Date.now());
+          document.getElementById("stageLockOverlay").classList.add("hidden");
+        } else {
+          keyBadge.textContent = "KEY: LOCKED"; keyBadge.style.color = "#fecdd3";
+          dot.style.background = "#fb7185"; lbl.textContent = "Chưa mở khóa Key"; lbl.style.color = "#fecdd3";
+          keyLbl.textContent = "—"; ttlLbl.textContent = "00:00:00";
+          document.getElementById("stageLockOverlay").classList.remove("hidden");
+        }
+      }
+
+      function resetAdminFormHidden() {
+        const passEl = document.getElementById("adminPassInput");
+        const togglePass = document.getElementById("toggleAdminPassBtn");
+        if (passEl) { passEl.type = "password"; passEl.value = ""; }
+        if (togglePass) togglePass.textContent = "Hiện";
+      }
+
+      function switchPortal(name) {
+        if (name !== "admin") resetAdminFormHidden();
+        ["fireworks", "shop", "getkey", "stats", "admin"].forEach(p => document.getElementById(`portal-${p}`).classList.toggle("hidden", p !== name));
+        document.querySelectorAll(".portal-tab").forEach(b => { b.className = "portal-tab" + (b.dataset.portal === name ? ` active-${name}` : ""); });
+        if (name === "shop") { renderTierGrid(); renderTierHistory(); renderLockedHashes(); renderRareShop(); }
+        if (name === "getkey") renderGetKeyTable();
+        if (name === "stats") renderStats();
+        if (name === "admin" && adminLoggedIn) renderAdminTables();
+      }
+
+      function renderCatalog() {
+        const q = document.getElementById("styleSearchInput").value.trim().toLowerCase(), cat = document.getElementById("styleFilterSelect").value, owned = getOwnedRare();
+        const list = build100Styles().filter(s => (cat !== "RARE" || s.rare) && (cat === "ALL" || cat === "RARE" || s.cat === cat) && (!q || s.name.toLowerCase().includes(q) || s.code.toLowerCase().includes(q)));
+        document.getElementById("catalogCount").textContent = `${list.length}/100`;
+        document.getElementById("styleCatalogList").innerHTML = list.map(s => {
+          const isOwned = !s.rare || owned.has(s.id), active = s.id === selectedStyleId;
+          return `<button type="button" data-style-id="${s.id}" class="glass-sm between" style="padding:9px 11px;text-align:left;${active ? "border-color:#fbbf24;background:rgba(251,191,36,0.16);" : ""}">
+            <div style="min-width:0;"><div style="font-size:12px;font-weight:700;color:#fff;"><span class="mono" style="color:#fcd34d;">${s.code}</span> ${s.name}</div><div class="small">${s.cat} • Hue ${s.hue}° • x${s.speed.toFixed(1)}</div></div>
+            ${s.rare ? `<span class="pill mono" style="color:${isOwned ? "#6ee7b7" : "#7dd3fc"};">${isOwned ? "Mở" : s.rare.gems + "💎"}</span>` : `<span class="small mono">FREE</span>`}
+          </button>`;
+        }).join("");
+      }
+
+      function renderTubeMatrix() {
+        document.getElementById("rackRemainingLabel").textContent = `${rackTubes.filter(t => t.state === "ready").length}/30`;
+        document.getElementById("tubeMatrix").innerHTML = rackTubes.map(t => `<button type="button" data-tube="${t.id}" class="tube-btn mono ${t.state}">${t.id + 1}</button>`).join("");
+      }
+
+      function syncHoloCard() {
+        const th = CARRIER_THEMES[selectedCarrier] || CARRIER_THEMES.VIETTEL;
+        document.getElementById("holoCard").style.background = th.grad;
+        document.getElementById("holoCarrierBadge").textContent = th.label;
+        document.getElementById("holoCarrierBadge").style.color = th.accent;
+        document.getElementById("holoDenomBadge").textContent = `${fmtVnd(selectedDenom)} → ${Math.floor(selectedDenom / 1000) * 4}💎`;
+        const ser = document.getElementById("cardSerialInput").value.replace(/\D+/g, "");
+        const pin = document.getElementById("cardPinInput").value.replace(/\D+/g, "");
+        document.getElementById("holoSerialPreview").textContent = ser ? ser.replace(/(.{4})/g, "$1 ").trim() : "•••• •••• ••••";
+        document.getElementById("holoPinPreview").textContent = pin ? "•".repeat(Math.min(pin.length, 14)) : "•••• •••• ••••";
+        document.querySelectorAll(".carrier-btn").forEach(b => { b.style.borderColor = b.dataset.carrier === selectedCarrier ? "#fbbf24" : "rgba(148,163,184,0.25)"; b.style.color = b.dataset.carrier === selectedCarrier ? "#fde68a" : "#f8fafc"; });
+        document.querySelectorAll(".denom-btn").forEach(b => { const on = Number(b.dataset.denom) === selectedDenom; b.style.borderColor = on ? "#fbbf24" : "rgba(148,163,184,0.16)"; b.style.background = on ? "rgba(251,191,36,0.16)" : "rgba(4,9,20,0.78)"; });
+      }
+
+      // Chuẩn hóa & băm SHA-256 chống nạp trùng (không lưu mã thô)
+      async function verifyAndHashCard(fb, holo) {
+        const telco = String(selectedCarrier || "VIETTEL").trim().toUpperCase();
+        const serial = document.getElementById("cardSerialInput").value.replace(/\D+/g, "");
+        const pin = document.getElementById("cardPinInput").value.replace(/\D+/g, "");
+        if (serial.length < 10 || serial.length > 16 || pin.length < 11 || pin.length > 15) {
+          fb.className = "err-text"; fb.textContent = "Seri cần 10–16 số và Mã thẻ/PIN cần 11–15 số.";
+          holo.classList.add("shake"); setTimeout(() => holo.classList.remove("shake"), 340);
+          return null;
+        }
+        const serialHash = await sha256Hex(`${CARD_SALT}:SER:${telco}:${serial}`);
+        const codeHash = await sha256Hex(`${CARD_SALT}:PIN:${telco}:${pin}`);
+        const used = readStore(STORE_KEYS.usedCards, []);
+        if (used.some(c => c.codeHash === codeHash || c.serialHash === serialHash)) {
+          fb.className = "err-text";
+          fb.textContent = `⛔ TỪ CHỐI: Mã/Seri (${shortHash(codeHash)}) đã bị khóa SHA-256, không thể dùng lại!`;
+          holo.classList.add("shake"); setTimeout(() => holo.classList.remove("shake"), 340);
+          recordAudit("CARD", `Chặn nạp trùng SHA-256 ${telco} ${shortHash(codeHash)}`);
+          toast("Mã thẻ đã bị khóa — từ chối nạp trùng!", "err");
+          return null;
+        }
+        return { telco, serialHash, codeHash, used };
+      }
+
+      async function redeemVietCard() {
+        const fb = document.getElementById("cardFeedback"), holo = document.getElementById("holoCard");
+        const v = await verifyAndHashCard(fb, holo); if (!v) return;
+        playSfx("scan"); holo.classList.add("scanning"); document.getElementById("holoStatusText").textContent = "Đang quét laser & khóa SHA-256...";
+        await new Promise(r => setTimeout(r, 950)); holo.classList.remove("scanning");
+        const baseGems = Math.floor(selectedDenom / 1000) * 4, vip = computeVip(), bonusGems = Math.round((baseGems * vip.bonusPct) / 100), totalGems = baseGems + bonusGems;
+        v.used.unshift({
+          carrier: v.telco, denom: selectedDenom, gems: totalGems,
+          serialHash: v.serialHash, codeHash: v.codeHash,
+          status: "LOCKED_USED", kind: "GEM",
+          time: new Date().toLocaleTimeString("vi-VN", { hour12: false }),
+          usedAt: Date.now()
+        });
+        writeStore(STORE_KEYS.usedCards, v.used); setGems(getGems() + totalGems); addVipXp(totalGems);
+        const tok = await signBundle(readStore(STORE_KEYS.keys, [])), u = new URL(window.location.href); u.searchParams.set("link", tok);
+        document.getElementById("receiptKeyText").textContent = `Nạp ${v.telco} ${fmtVnd(selectedDenom)} → +${totalGems}💎 (Hash: ${shortHash(v.codeHash)})`;
+        document.getElementById("receiptLinkInput").value = u.toString();
+        document.getElementById("downloadReceiptBtn").dataset.receipt = `BIEN LAI NAP KIM CUONG\n${v.telco} ${fmtVnd(selectedDenom)}\n+${totalGems} kim cuong\nCode Hash (SHA-256): ${v.codeHash}`;
+        document.getElementById("cardSerialInput").value = ""; document.getElementById("cardPinInput").value = "";
+        syncHoloCard(); syncVipUi(); renderLockedHashes(); renderStats();
+        fb.className = "ok-text"; fb.textContent = `✅ Thành công! +${totalGems}💎. Đã khóa mã (${shortHash(v.codeHash)}) vĩnh viễn.`;
+        recordAudit("CARD", `Nạp ${v.telco} ${fmtVnd(selectedDenom)} (+${totalGems}💎) • Khóa ${shortHash(v.codeHash)}`);
+        toast(`Đã nạp +${totalGems}💎 & khóa SHA-256!`, "ok");
+      }
+
+      async function buyTierByCard() {
+        const fb = document.getElementById("cardFeedback"), holo = document.getElementById("holoCard");
+        const tier = getSelectedTier();
+        if (selectedDenom < tier.price) {
+          const short = tier.price - selectedDenom;
+          fb.className = "err-text"; fb.textContent = `Thiếu ${fmtVnd(short)} cho bậc ${tier.label} (${fmtVnd(tier.price)}). Hãy chọn mệnh giá thẻ cao hơn.`;
+          holo.classList.add("shake"); setTimeout(() => holo.classList.remove("shake"), 340); return;
+        }
+        const v = await verifyAndHashCard(fb, holo); if (!v) return;
+        playSfx("scan"); holo.classList.add("scanning"); document.getElementById("holoStatusText").textContent = "Đang cấp Key & khóa SHA-256...";
+        await new Promise(r => setTimeout(r, 950)); holo.classList.remove("scanning");
+
+        const surplusVnd = selectedDenom - tier.price;
+        const bonusGems = Math.floor(surplusVnd / 1000) * 4;
+        const rec = createKeyRecord(tier, `CARD-${v.telco}`);
+        const keys = readStore(STORE_KEYS.keys, []); keys.unshift(rec); writeStore(STORE_KEYS.keys, keys);
+        writeStore(STORE_KEYS.session, { code: rec.code, expiresAt: rec.expiresAt });
+
+        v.used.unshift({
+          carrier: v.telco, denom: selectedDenom, gems: bonusGems,
+          serialHash: v.serialHash, codeHash: v.codeHash,
+          status: "LOCKED_USED", kind: "KEYBUY", tierId: tier.id,
+          time: new Date().toLocaleTimeString("vi-VN", { hour12: false }),
+          usedAt: Date.now()
+        });
+        writeStore(STORE_KEYS.usedCards, v.used);
+        if (bonusGems > 0) { setGems(getGems() + bonusGems); addVipXp(bonusGems); }
+
+        const hist = readStore(STORE_KEYS.tierHistory, []);
+        hist.unshift({ time: new Date().toLocaleTimeString("vi-VN", { hour12: false }), tierLabel: tier.label, carrier: v.telco, price: tier.price, bonusGems, code: rec.code });
+        writeStore(STORE_KEYS.tierHistory, hist.slice(0, 60));
+
+        const tok = await signBundle(keys), u = new URL(window.location.href); u.searchParams.set("link", tok);
+        document.getElementById("receiptKeyText").textContent = `Key ${tier.label}: ${rec.code} • Dư ${fmtVnd(surplusVnd)} → +${bonusGems}💎`;
+        document.getElementById("receiptLinkInput").value = u.toString();
+        document.getElementById("downloadReceiptBtn").dataset.receipt = `BIEN LAI MUA KEY\nBac: ${tier.label} (${fmtVnd(tier.price)})\nThe: ${v.telco} ${fmtVnd(selectedDenom)}\nDu -> +${bonusGems} kim cuong\nKey: ${rec.code}\nCode Hash (SHA-256): ${v.codeHash}`;
+
+        document.getElementById("cardSerialInput").value = ""; document.getElementById("cardPinInput").value = "";
+        syncHoloCard(); syncVipUi(); syncSessionUi(); renderTierHistory(); renderLockedHashes(); renderGetKeyTable(); renderAdminTables(); renderStats();
+        fb.className = "ok-text"; fb.textContent = `✅ Đã cấp Key ${rec.code} (${tier.label})${bonusGems ? ` + ${bonusGems}💎 dư` : ""} & khóa ${shortHash(v.codeHash)}!`;
+        recordAudit("KEYBUY", `Mua ${tier.label} (${fmtVnd(tier.price)}) → ${rec.code} • Khóa ${shortHash(v.codeHash)}`);
+        toast(`Đã cấp Key ${rec.code}!`, "ok");
+      }
+
+      function renderRareShop() {
+        const owned = getOwnedRare(), gems = getGems(), styles = build100Styles();
+        document.getElementById("rareOwnedBadge").textContent = `Đã mở: ${owned.size}/${RARE_ITEMS.length}`;
+        document.getElementById("rareShopGrid").innerHTML = RARE_ITEMS.map(item => {
+          const st = styles.find(s => s.id === item.styleId) || styles[0], isOwned = owned.has(item.styleId);
+          return `<div class="glass-sm" style="padding:12px;display:flex;flex-direction:column;justify-content:space-between;gap:10px;${isOwned ? "border-color:rgba(52,211,153,0.55);" : ""}">
+            <div><div class="between"><span class="mono small" style="color:#fcd34d;font-weight:800;">${st.code}</span><span class="mono small" style="color:#7dd3fc;font-weight:900;">${item.gems}💎</span></div><div style="font-size:13px;font-weight:800;color:#fff;margin-top:3px;">${st.name}</div><div class="small" style="color:#fde68a;">${item.tier}</div><div class="small" style="margin-top:4px;">${item.note}</div></div>
+            ${isOwned ? `<button type="button" data-equip="${item.styleId}" class="btn btn-emerald">🎆 Dùng Ngay</button>` : `<button type="button" data-buy="${item.styleId}" ${gems >= item.gems ? "" : "disabled"} class="btn btn-sky">💎 Mua ${item.gems} Kim Cương</button>`}
+          </div>`;
+        }).join("");
+      }
+
+      // Canvas Stage + Arcade
+      const canvas = document.getElementById("stageCanvas"), ctx = canvas.getContext("2d");
+      const particles = [], rockets = [], mists = [], enemies = [], bullets = [];
+      let playerX = 0.5, lane = 1;
+      function resizeStage() { const r = canvas.getBoundingClientRect(), dpr = Math.min(window.devicePixelRatio || 1, 2); canvas.width = Math.max(1, Math.floor(r.width * dpr)); canvas.height = Math.max(1, Math.floor(r.height * dpr)); ctx.setTransform(dpr, 0, 0, dpr, 0, 0); }
+      function spawnBurst(x, y, style, power = 1) {
+        const n = Math.floor((style.rare ? 90 : 54) * power);
+        for (let i = 0; i < n; i++) { const a = (Math.PI * 2 * i) / n + (Math.random() - 0.5) * 0.2, sp = (1.6 + Math.random() * 4.8) * style.speed; particles.push({ x, y, vx: Math.cos(a) * sp, vy: Math.sin(a) * sp, hue: (style.hue + Math.random() * 30 - 15 + 360) % 360, alpha: 1, decay: 0.013 + Math.random() * 0.012, size: style.rare ? 2.6 : 2, trail: [] }); }
+        shakeMag = Math.max(shakeMag, style.rare ? 9 : 4); playSfx("boom");
+      }
+      function launchStyleAt(tx, ty, tubeId = null) {
+        if (!isKeyUnlocked()) { toast("Cần Key hợp lệ để phóng!", "err"); return; }
+        const st = build100Styles().find(s => s.id === selectedStyleId) || build100Styles()[0];
+        if (st.rare && !getOwnedRare().has(st.id)) { toast(`Kiểu ${st.code} cần ${st.rare.gems}💎 tại Shop Thẻ!`, "err"); switchPortal("shop"); return; }
+        const w = canvas.clientWidth || 800, h = canvas.clientHeight || 480, waterY = h * 0.78, sx = tubeId !== null ? w * 0.15 + (tubeId / 29) * w * 0.7 : w * 0.5;
+        rockets.push({ x: sx, y: waterY, tx, ty, life: 34, style: st, t0: performance.now() }); playSfx("spark");
+      }
+      function igniteRack() {
+        if (!isKeyUnlocked()) { toast("Cần Key hợp lệ để đốt giàn!", "err"); return; }
+        if (!lighterOn) { toast("Hãy bật lửa trước khi đốt giàn!", "info"); return; }
+        const w = canvas.clientWidth || 800, h = canvas.clientHeight || 480, ready = rackTubes.filter(t => t.state === "ready").slice(0, 10);
+        if (!ready.length) { toast("Giàn hết ống — bấm Nạp 30 ống.", "info"); return; }
+        ready.forEach((t, idx) => { t.state = "fired"; setTimeout(() => launchStyleAt(w * (0.14 + (idx / 9) * 0.72), h * (0.16 + Math.random() * 0.28), t.id), idx * 120); });
+        renderTubeMatrix(); recordAudit("LAUNCH", `Đốt giàn ${ready.length} ống`, 120);
+      }
+      function abortRack() {
+        rockets.length = 0; rackTubes.forEach(t => { if (t.state === "ready") t.state = "aborted"; }); lighterOn = false;
+        document.getElementById("flameCursor").classList.add("hidden"); document.getElementById("lighterLabel").textContent = "TẮT"; renderTubeMatrix();
+        const w = canvas.clientWidth || 800, h = canvas.clientHeight || 480;
+        for (let i = 0; i < 24; i++) mists.push({ x: w * 0.5 + (Math.random() - 0.5) * 220, y: h * 0.78 - 10, vx: (Math.random() - 0.5) * 3, vy: -1 - Math.random() * 1.5, r: 14 + Math.random() * 16, alpha: 0.6 });
+        playSfx("abort"); recordAudit("ABORT", "Hủy giàn & ngắt ngòi khẩn cấp"); toast("Đã hủy pháo & phun hơi.", "info");
+      }
+      function loopCanvas() {
+        const w = canvas.clientWidth || 800, h = canvas.clientHeight || 480, waterY = h * 0.78;
+        ctx.fillStyle = "rgba(2,5,13,0.25)"; ctx.fillRect(0, 0, w, h); ctx.save();
+        if (shakeMag > 0.2) { ctx.translate((Math.random() - 0.5) * shakeMag, (Math.random() - 0.5) * shakeMag); shakeMag *= 0.85; }
+        for (let i = rockets.length - 1; i >= 0; i--) { const r = rockets[i]; r.x += (r.tx - r.x) * 0.12; r.y += (r.ty - r.y) * 0.12; r.life--; ctx.fillStyle = "#fef08a"; ctx.beginPath(); ctx.arc(r.x, r.y, 3, 0, Math.PI * 2); ctx.fill(); if (r.life <= 0) { spawnBurst(r.tx, r.ty, r.style, 1); recordAudit("LAUNCH", `Nổ ${r.style.code}`, Math.round(performance.now() - r.t0)); rockets.splice(i, 1); } }
+        for (let i = particles.length - 1; i >= 0; i--) {
+          const p = particles[i]; p.trail.push({ x: p.x, y: p.y }); if (p.trail.length > 6) p.trail.shift(); p.x += p.vx; p.y += p.vy; p.vy += 0.055; p.vx *= 0.985; p.alpha -= p.decay;
+          if (p.alpha <= 0) { particles.splice(i, 1); continue; } ctx.strokeStyle = `hsla(${p.hue},95%,65%,${p.alpha})`; ctx.lineWidth = p.size; ctx.beginPath();
+          p.trail.forEach((pt, idx) => idx === 0 ? ctx.moveTo(pt.x, pt.y) : ctx.lineTo(pt.x, pt.y)); ctx.stroke();
+          if (p.y < waterY) { const ry = waterY + (waterY - p.y) * 0.4; if (ry < h) { ctx.fillStyle = `hsla(${p.hue},85%,60%,${p.alpha * 0.22})`; ctx.fillRect(p.x, ry, 2, 2); } }
+        }
+        if (arcadeMode !== "fireworks") {
+          if (Math.random() < 0.035) enemies.push({ x: arcadeMode === "race" ? w * (0.28 + Math.floor(Math.random() * 3) * 0.22) : Math.random() * (w - 60) + 30, y: -20, vy: arcadeMode === "race" ? 5.2 : 2.3 });
+          for (let i = bullets.length - 1; i >= 0; i--) { const b = bullets[i]; b.y -= 8.5; ctx.fillStyle = "#38bdf8"; ctx.fillRect(b.x - 2, b.y - 10, 4, 12); if (b.y < 0) bullets.splice(i, 1); }
+          for (let i = enemies.length - 1; i >= 0; i--) {
+            const e = enemies[i]; e.y += e.vy; ctx.fillStyle = arcadeMode === "race" ? "#fb7185" : "#fbbf24"; ctx.fillRect(e.x - 16, e.y - 12, 32, 24); let hit = false;
+            for (let j = bullets.length - 1; j >= 0; j--) if (Math.hypot(bullets[j].x - e.x, bullets[j].y - e.y) < 24) { bullets.splice(j, 1); hit = true; break; }
+            if (hit) { const mult = computeVip().comboMult; arcadeScore += Math.round(25 * mult); syncVipUi(); spawnBurst(e.x, e.y, { hue: 190, speed: 0.9, rare: false }, 0.7); recordAudit("ARCADE", `${arcadeMode.toUpperCase()} +${Math.round(25 * mult)} (x${mult})`); enemies.splice(i, 1); }
+            else if (e.y > h) enemies.splice(i, 1);
+          }
+          const px = arcadeMode === "race" ? w * (0.28 + lane * 0.22) : w * playerX; ctx.fillStyle = "#34d399"; ctx.beginPath(); ctx.arc(px, h * 0.85, 14, 0, Math.PI * 2); ctx.fill();
+        }
+        for (let i = mists.length - 1; i >= 0; i--) { const m = mists[i]; m.x += m.vx; m.y += m.vy; m.r += 0.3; m.alpha -= 0.015; if (m.alpha <= 0) { mists.splice(i, 1); continue; } ctx.fillStyle = `rgba(226,232,240,${m.alpha * 0.38})`; ctx.beginPath(); ctx.arc(m.x, m.y, m.r, 0, Math.PI * 2); ctx.fill(); }
+        const wg = ctx.createLinearGradient(0, waterY, 0, h); wg.addColorStop(0, "rgba(14,116,144,0.22)"); wg.addColorStop(1, "rgba(2,6,23,0.95)"); ctx.fillStyle = wg; ctx.fillRect(0, waterY, w, h - waterY); ctx.restore(); requestAnimationFrame(loopCanvas);
+      }
+
+      // Tables & Charts
+      function renderGetKeyTable() {
+        const keys = readStore(STORE_KEYS.keys, []), now = Date.now();
+        document.getElementById("getKeyTableBody").innerHTML = keys.map(k => {
+          const ok = isKeyActive(k, now), isPerm = k.durationMode === "permanent" || k.expiresAt === null;
+          return `<tr><td style="font-weight:700;color:#6ee7b7;">${k.code}</td><td style="color:#7dd3fc;">${k.tierLabel || k.durationMode}</td><td>${k.revoked ? "REVOKED" : (ok ? "ACTIVE" : "EXPIRED")}</td><td style="color:#fcd34d;">${!ok ? "00:00:00" : (isPerm ? "VĨNH VIỄN ∞" : fmtHMS(k.expiresAt - now))}</td><td style="text-align:right;"><button type="button" data-use-key="${k.code}" class="btn btn-emerald" style="padding:5px 10px;">Dùng</button></td></tr>`;
+        }).join("") || `<tr><td colspan="5" class="muted" style="text-align:center;">Chưa có key.</td></tr>`;
+      }
+      function drawBar(id, vals, color) {
+        const c = document.getElementById(id), g = c.getContext("2d"), w = c.width = c.clientWidth || 280, h = c.height = 160;
+        g.clearRect(0, 0, w, h); const max = Math.max(1, ...vals), bw = Math.max(14, (w - 28) / Math.max(1, vals.length) - 8);
+        vals.forEach((v, i) => { const bh = Math.max(4, ((h - 28) * v) / max); g.fillStyle = color; g.fillRect(14 + i * (bw + 8), h - 12 - bh, bw, bh); });
+      }
+      function renderStats() {
+        const keys = readStore(STORE_KEYS.keys, []), cards = readStore(STORE_KEYS.usedCards, []), logs = readStore(STORE_KEYS.audit, []), now = Date.now();
+        const active = keys.filter(k => isKeyActive(k, now)).length, perm = keys.filter(k => !k.revoked && (k.durationMode === "permanent" || k.expiresAt === null)).length;
+        const launches = logs.filter(l => l.type === "LAUNCH"), aborts = logs.filter(l => l.type === "ABORT");
+        const rev = cards.reduce((s, c) => s + (c.denom || 0), 0), gems = cards.reduce((s, c) => s + (c.gems || 0), 0);
+        const avgLat = launches.length ? Math.round(launches.reduce((a, b) => a + (b.latencyMs || 120), 0) / launches.length) : 0, vip = computeVip();
+        document.getElementById("kpiActiveKeys").textContent = String(active);
+        document.getElementById("kpiPermKeys").textContent = `${perm} vĩnh viễn ∞ • ${Math.max(0, active - perm)} theo giờ`;
+        document.getElementById("kpiRevenue").textContent = fmtVnd(rev);
+        document.getElementById("kpiGemsMinted").textContent = `${gems}💎 đã nạp • ${cards.length} hash đã khóa`;
+        document.getElementById("kpiLaunches").textContent = String(launches.length);
+        document.getElementById("kpiAborts").textContent = `${aborts.length} lượt hủy / ngắt ngòi`;
+        document.getElementById("kpiVipRank").textContent = `VIP ${vip.level}`;
+        document.getElementById("kpiLatency").textContent = `${avgLat}ms • Tích lũy ${vip.xp}💎`;
+        drawBar("chartLaunchAbort", [launches.length, aborts.length], "#fbbf24");
+        drawBar("chartRevenue", cards.slice(0, 7).map(c => c.denom || 0).reverse(), "#38bdf8");
+        drawBar("chartGems", [gems, Math.max(0, gems - getGems())], "#34d399");
+        const f = document.getElementById("auditFilterSelect").value, rows = f === "ALL" ? logs : logs.filter(l => l.type === f);
+        document.getElementById("auditLogList").innerHTML = rows.map(r => `<div><span class="muted">[${r.time}]</span> <strong style="color:#fcd34d;">${r.type}</strong> ${r.detail}</div>`).join("") || `<div class="muted">Chưa có sự kiện.</div>`;
+      }
+      function renderAdminTables() {
+        const keys = readStore(STORE_KEYS.keys, []);
+        document.getElementById("adminKeyBody").innerHTML = keys.map((k, i) => `<tr>
+          <td style="color:#fcd34d;font-weight:700;">${k.code}</td><td style="color:#7dd3fc;">${k.tierLabel || k.durationMode}</td><td>${k.revoked ? "REVOKED" : "ACTIVE"}</td>
+          <td style="text-align:right;">
+            <button type="button" data-kact="ext12" data-i="${i}" class="btn btn-sky" style="padding:3px 6px;">+12h</button>
+            <button type="button" data-kact="ext1w" data-i="${i}" class="btn" style="padding:3px 6px;color:#bae6fd;">+1w</button>
+            <button type="button" data-kact="perm" data-i="${i}" class="btn btn-emerald" style="padding:3px 6px;">∞</button>
+            <button type="button" data-kact="rev" data-i="${i}" class="btn btn-amber" style="padding:3px 6px;">${k.revoked ? "Mở" : "Thu hồi"}</button>
+            <button type="button" data-kact="del" data-i="${i}" class="btn btn-rose" style="padding:3px 6px;">Xóa</button>
+          </td>
+        </tr>`).join("");
+        const cards = readStore(STORE_KEYS.usedCards, []);
+        document.getElementById("adminCardBody").innerHTML = cards.map((c, i) => `<tr><td>${c.carrier}</td><td style="color:#7dd3fc;">${shortHash(c.codeHash)}</td><td>${fmtVnd(c.denom || 0)}</td><td style="text-align:right;"><button type="button" data-cunlock="${i}" class="btn btn-rose" style="padding:3px 7px;">Gỡ hash</button></td></tr>`).join("") || `<tr><td colspan="4" class="muted" style="text-align:center;">Trống</td></tr>`;
+      }
+
+      function bindAll() {
+        document.querySelectorAll(".portal-tab").forEach(b => b.addEventListener("click", () => switchPortal(b.dataset.portal)));
+        document.getElementById("jumpShopBtn").addEventListener("click", () => switchPortal("shop"));
+        document.getElementById("jumpGetKeyBtn").addEventListener("click", () => switchPortal("getkey"));
+        document.getElementById("overlayShopBtn").addEventListener("click", () => switchPortal("shop"));
+        document.getElementById("overlayGetKeyBtn").addEventListener("click", () => switchPortal("getkey"));
+        document.getElementById("lockClientBtn").addEventListener("click", () => { abortRack(); writeStore(STORE_KEYS.session, null); syncSessionUi(); toast("Đã khóa Cổng Pháo Hoa Pro."); });
+
+        document.querySelectorAll(".arcade-btn").forEach(b => b.addEventListener("click", () => { arcadeMode = b.dataset.mode; document.querySelectorAll(".arcade-btn").forEach(x => x.className = "arcade-btn btn" + (x.dataset.mode === arcadeMode ? " btn-emerald" : "")); }));
+        document.getElementById("styleSearchInput").addEventListener("input", renderCatalog);
+        document.getElementById("styleFilterSelect").addEventListener("change", renderCatalog);
+        document.getElementById("styleCatalogList").addEventListener("click", e => { const b = e.target.closest("[data-style-id]"); if (!b) return; selectedStyleId = Number(b.dataset.styleId); document.getElementById("activeStyleLabel").textContent = `#${String(selectedStyleId).padStart(3, "0")}`; renderCatalog(); });
+
+        document.getElementById("toggleLighterBtn").addEventListener("click", () => { lighterOn = !lighterOn; document.getElementById("lighterLabel").textContent = lighterOn ? "BẬT" : "TẮT"; document.getElementById("lighterLabel").style.color = lighterOn ? "#fcd34d" : "#fecdd3"; document.getElementById("flameCursor").classList.toggle("hidden", !lighterOn); playSfx("spark"); });
+        document.getElementById("igniteRackBtn").addEventListener("click", igniteRack);
+        document.getElementById("finaleBtn").addEventListener("click", () => { lighterOn = true; igniteRack(); });
+        document.getElementById("abortRackBtn").addEventListener("click", abortRack);
+        document.getElementById("mistBtn").addEventListener("click", () => { const w = canvas.clientWidth || 800, h = canvas.clientHeight || 480; for (let i = 0; i < 30; i++) mists.push({ x: w * 0.5 + (Math.random() - 0.5) * 240, y: h * 0.78 - 10, vx: (Math.random() - 0.5) * 3, vy: -1 - Math.random() * 1.5, r: 14 + Math.random() * 18, alpha: 0.65 }); playSfx("abort"); });
+        document.getElementById("reloadRackBtn").addEventListener("click", () => { rackTubes = Array.from({ length: 30 }, (_, i) => ({ id: i, state: "ready" })); renderTubeMatrix(); toast("Đã nạp lại 30 ống.", "ok"); });
+        document.getElementById("tubeMatrix").addEventListener("click", e => { const b = e.target.closest("[data-tube]"); if (!b) return; const t = rackTubes[Number(b.dataset.tube)]; if (!t) return; if (t.state === "ready") { t.state = "fired"; const w = canvas.clientWidth || 800, h = canvas.clientHeight || 480; launchStyleAt(w * (0.14 + (t.id / 29) * 0.72), h * (0.18 + Math.random() * 0.25), t.id); } else { t.state = "aborted"; playSfx("abort"); } renderTubeMatrix(); });
+        document.getElementById("audioBtn").addEventListener("click", () => { audioOn = !audioOn; document.getElementById("audioBtn").textContent = audioOn ? "🔊 Web Audio: BẬT" : "🔇 Web Audio: TẮT"; });
+
+        window.addEventListener("pointermove", e => {
+          if (lighterOn) { const c = document.getElementById("flameCursor"); c.style.left = `${e.clientX}px`; c.style.top = `${e.clientY}px`; }
+          const holo = document.getElementById("holoCard");
+          if (holo) {
+            const hr = holo.getBoundingClientRect();
+            if (e.clientX >= hr.left && e.clientX <= hr.right && e.clientY >= hr.top && e.clientY <= hr.bottom) {
+              holo.style.transform = `rotateX(${(((e.clientY - hr.top) / hr.height - 0.5) * -12).toFixed(1)}deg) rotateY(${(((e.clientX - hr.left) / hr.width - 0.5) * 12).toFixed(1)}deg)`;
+              holo.style.setProperty("--shine", `${(((e.clientX - hr.left) / hr.width) * 120 - 50).toFixed(0)}%`);
+            } else holo.style.transform = "none";
+          }
+          const r = canvas.getBoundingClientRect(); if (r.width) playerX = Math.max(0.08, Math.min(0.92, (e.clientX - r.left) / r.width));
+        });
+        canvas.addEventListener("pointerdown", e => { const r = canvas.getBoundingClientRect(), x = e.clientX - r.left, y = e.clientY - r.top; if (arcadeMode === "fireworks") launchStyleAt(x, Math.max(40, y)); else { if (arcadeMode === "race") lane = (lane + 1) % 3; bullets.push({ x, y: r.height * 0.82 }); playSfx("spark"); } });
+        window.addEventListener("keydown", e => { if (arcadeMode === "fireworks") return; if (e.key === "ArrowLeft") { playerX = Math.max(0.08, playerX - 0.06); lane = Math.max(0, lane - 1); } if (e.key === "ArrowRight") { playerX = Math.min(0.92, playerX + 0.06); lane = Math.min(2, lane + 1); } if (e.key === " ") { const w = canvas.clientWidth || 800, h = canvas.clientHeight || 480; bullets.push({ x: arcadeMode === "race" ? w * (0.28 + lane * 0.22) : w * playerX, y: h * 0.82 }); playSfx("spark"); } });
+
+        // Tiers & Shop
+        document.getElementById("tierGrid").addEventListener("click", e => { const b = e.target.closest("[data-tier]"); if (!b) return; selectedTierId = b.dataset.tier; renderTierGrid(); });
+        document.getElementById("resetTierDefaultBtn").addEventListener("click", () => { writeStore(STORE_KEYS.tiers, DEFAULT_TIERS); selectedTierId = "perm"; renderTierGrid(); toast("Đã đặt lại 10 bậc giá mặc định.", "ok"); });
+        document.getElementById("buyTierByCardBtn").addEventListener("click", buyTierByCard);
+
+        document.querySelectorAll(".carrier-btn").forEach(b => b.addEventListener("click", () => { selectedCarrier = b.dataset.carrier; syncHoloCard(); }));
+        document.querySelectorAll(".denom-btn").forEach(b => b.addEventListener("click", () => { selectedDenom = Number(b.dataset.denom); syncHoloCard(); }));
+        document.getElementById("cardSerialInput").addEventListener("input", syncHoloCard);
+        document.getElementById("cardPinInput").addEventListener("input", syncHoloCard);
+        document.getElementById("sampleCardBtn").addEventListener("click", () => { const d = (n) => Array.from({ length: n }, () => Math.floor(Math.random() * 10)).join(""); document.getElementById("cardSerialInput").value = d(12); document.getElementById("cardPinInput").value = d(13); syncHoloCard(); });
+        document.getElementById("redeemCardBtn").addEventListener("click", redeemVietCard);
+        document.getElementById("downloadReceiptBtn").addEventListener("click", () => { const txt = document.getElementById("downloadReceiptBtn").dataset.receipt; if (!txt) return; const blob = new Blob([txt], { type: "text/plain;charset=utf-8" }); const u = URL.createObjectURL(blob); const a = document.createElement("a"); a.href = u; a.download = "bien-lai-the.txt"; a.click(); URL.revokeObjectURL(u); });
+
+        document.getElementById("rareShopGrid").addEventListener("click", e => {
+          const buy = e.target.closest("[data-buy]");
+          if (buy) { const id = Number(buy.dataset.buy), item = RARE_ITEMS.find(r => r.styleId === id); if (!item || getGems() < item.gems) return; setGems(getGems() - item.gems); writeStore(STORE_KEYS.ownedRare, Array.from(getOwnedRare()).concat(id)); selectedStyleId = id; document.getElementById("activeStyleLabel").textContent = `#${String(id).padStart(3, "0")}`; recordAudit("GEM", `Mua pháo hoa hiếm #${String(id).padStart(3, "0")} (-${item.gems}💎)`); renderRareShop(); renderCatalog(); toast(`Đã mở khóa #${String(id).padStart(3, "0")}!`, "ok"); return; }
+          const eq = e.target.closest("[data-equip]"); if (eq) { selectedStyleId = Number(eq.dataset.equip); document.getElementById("activeStyleLabel").textContent = `#${String(selectedStyleId).padStart(3, "0")}`; switchPortal("fireworks"); renderCatalog(); }
+        });
+
+        // Get Key
+        document.querySelectorAll(".demo-key-btn").forEach(b => b.addEventListener("click", () => { document.getElementById("getKeyInput").value = b.dataset.demo; }));
+        document.getElementById("clearDemoKeysBtn").addEventListener("click", () => { writeStore(STORE_KEYS.keys, readStore(STORE_KEYS.keys, []).filter(k => !String(k.code).includes("-DEMO-"))); renderGetKeyTable(); renderAdminTables(); toast("Đã xóa Demo Keys.", "info"); });
+        document.getElementById("activateKeyBtn").addEventListener("click", () => {
+          const code = document.getElementById("getKeyInput").value.trim().toUpperCase(); if (!code) return;
+          const keys = readStore(STORE_KEYS.keys, []); let rec = keys.find(k => k.code === code);
+          if (!rec && code.startsWith("FPSPERM-DEMO-")) { rec = createKeyRecord(DEFAULT_TIERS[0], "DEMO-OFFLINE", code); keys.unshift(rec); writeStore(STORE_KEYS.keys, keys); }
+          else if (!rec && code.startsWith("FPS90H-DEMO-")) { rec = createKeyRecord(DEFAULT_TIERS[1], "DEMO-OFFLINE", code); keys.unshift(rec); writeStore(STORE_KEYS.keys, keys); }
+          else if (!rec && code.startsWith("FPS12H-DEMO-")) { rec = createKeyRecord(DEFAULT_TIERS[4], "DEMO-OFFLINE", code); keys.unshift(rec); writeStore(STORE_KEYS.keys, keys); }
+          if (!rec || !isKeyActive(rec)) { toast("Key không hợp lệ, bị thu hồi hoặc hết hạn.", "err"); return; }
+          writeStore(STORE_KEYS.session, { code: rec.code, expiresAt: rec.expiresAt }); syncSessionUi(); renderGetKeyTable(); switchPortal("fireworks"); toast(`Đã mở khóa ${rec.code}!`, "ok");
+        });
+        document.getElementById("getKeyTableBody").addEventListener("click", e => { const b = e.target.closest("[data-use-key]"); if (!b) return; document.getElementById("getKeyInput").value = b.dataset.useKey; document.getElementById("activateKeyBtn").click(); });
+        document.getElementById("importBundleBtn").addEventListener("click", async () => { try { const n = await importBundleToken(document.getElementById("bundleImportInput").value); renderGetKeyTable(); toast(`Đã nạp ${n} key.`, "ok"); } catch (err) { toast(err.message, "err"); } });
+        document.getElementById("exportBundleBtn").addEventListener("click", async () => { const tok = await signBundle(readStore(STORE_KEYS.keys, [])); const u = new URL(window.location.href); u.searchParams.set("link", tok); document.getElementById("bundleImportInput").value = u.toString(); toast("Đã xuất Link ?link= FPS1.", "ok"); });
+
+        // Stats
+        document.getElementById("auditFilterSelect").addEventListener("change", renderStats);
+        document.getElementById("exportJsonBtn").addEventListener("click", () => { const blob = new Blob([JSON.stringify(readStore(STORE_KEYS.audit, []), null, 2)], { type: "application/json" }); const u = URL.createObjectURL(blob); const a = document.createElement("a"); a.href = u; a.download = "stats.json"; a.click(); URL.revokeObjectURL(u); });
+        document.getElementById("exportCsvBtn").addEventListener("click", () => { const rows = readStore(STORE_KEYS.audit, []); const csv = "time,type,detail\n" + rows.map(r => `"${r.time}","${r.type}","${String(r.detail).replace(/"/g, '""')}"`).join("\n"); const blob = new Blob([csv], { type: "text/csv" }); const u = URL.createObjectURL(blob); const a = document.createElement("a"); a.href = u; a.download = "stats.csv"; a.click(); URL.revokeObjectURL(u); });
+
+        // Admin Studio (xác thực qua SHA-256, không hiển thị mật khẩu ở UI)
+        const passEl = document.getElementById("adminPassInput"), togglePass = document.getElementById("toggleAdminPassBtn");
+        togglePass.addEventListener("click", () => { const h = passEl.type === "password"; passEl.type = h ? "text" : "password"; togglePass.textContent = h ? "Ẩn" : "Hiện"; });
+        document.getElementById("adminLoginBtn").addEventListener("click", async () => {
+          const raw = passEl.value;
+          resetAdminFormHidden();
+          document.getElementById("adminEngineLabel").textContent = (window.crypto && window.crypto.subtle) ? "Engine: WebCrypto SHA-256" : "Engine: Pure-JS SHA-256 Fallback";
+          const computed = await sha256Hex(raw);
+          const ok = (computed === ADMIN_PASS_HASH);
+          const err = document.getElementById("adminAuthErr");
+          if (!ok) {
+            err.textContent = "Mật khẩu không chính xác."; err.classList.remove("hidden");
+            document.getElementById("adminLoginCard").classList.add("shake");
+            setTimeout(() => document.getElementById("adminLoginCard").classList.remove("shake"), 340);
+            return;
+          }
+          err.classList.add("hidden"); adminLoggedIn = true;
+          document.getElementById("adminLoginCard").classList.add("hidden");
+          document.getElementById("adminPanel").classList.remove("hidden");
+          renderTierGrid(); renderAdminTables(); toast("Đã mở khóa Admin Studio.", "ok");
+        });
+        document.getElementById("adminLogoutBtn").addEventListener("click", () => {
+          adminLoggedIn = false; resetAdminFormHidden();
+          document.getElementById("adminPanel").classList.add("hidden");
+          document.getElementById("adminLoginCard").classList.remove("hidden");
+        });
+        document.getElementById("adminSaveTiersBtn").addEventListener("click", () => {
+          const tiers = getTiers();
+          document.querySelectorAll("[data-tier-price]").forEach(inp => {
+            const t = tiers.find(x => x.id === inp.dataset.tierPrice);
+            if (t) t.price = Math.max(1000, Number(inp.value) || t.price);
+          });
+          writeStore(STORE_KEYS.tiers, tiers); renderTierGrid(); toast("Đã lưu bậc giá & đồng bộ sang Shop.", "ok");
+        });
+        document.getElementById("adminGenKeysBtn").addEventListener("click", () => {
+          const tid = document.getElementById("adminKeyTierSelect").value, tier = getTiers().find(t => t.id === tid) || getTiers()[0];
+          const count = Math.max(1, Math.min(20, Number(document.getElementById("adminKeyCountInput").value) || 2));
+          const keys = readStore(STORE_KEYS.keys, []);
+          for (let i = 0; i < count; i++) keys.unshift(createKeyRecord(tier, "ADMIN-STUDIO"));
+          writeStore(STORE_KEYS.keys, keys); renderAdminTables(); renderGetKeyTable(); renderStats(); toast(`Đã cấp ${count} key (${tier.label}).`, "ok");
+        });
+        document.getElementById("adminSyncBundleBtn").addEventListener("click", async () => { const tok = await signBundle(readStore(STORE_KEYS.keys, [])); const u = new URL(window.location.href); u.searchParams.set("link", tok); document.getElementById("receiptLinkInput").value = u.toString(); toast("Đã ký & đồng bộ gói FPS1.", "ok"); });
+        document.getElementById("adminKeyBody").addEventListener("click", e => {
+          const b = e.target.closest("[data-kact]"); if (!b) return;
+          const keys = readStore(STORE_KEYS.keys, []), idx = Number(b.dataset.i), item = keys[idx]; if (!item) return;
+          if (b.dataset.kact === "ext12") { item.durationMode = "hours"; item.durationHours = (item.durationHours || 12) + 12; item.expiresAt = Math.max(Date.now(), Number(item.expiresAt) || Date.now()) + TTL_12H; }
+          else if (b.dataset.kact === "ext1w") { item.durationMode = "hours"; item.durationHours = (item.durationHours || 12) + 168; item.expiresAt = Math.max(Date.now(), Number(item.expiresAt) || Date.now()) + TTL_1W; }
+          else if (b.dataset.kact === "perm") { item.durationMode = "permanent"; item.durationHours = null; item.expiresAt = null; item.tierLabel = "Vĩnh viễn (∞)"; }
+          else if (b.dataset.kact === "rev") item.revoked = !item.revoked;
+          else if (b.dataset.kact === "del") keys.splice(idx, 1);
+          writeStore(STORE_KEYS.keys, keys); renderAdminTables(); renderGetKeyTable(); renderStats(); syncSessionUi();
+        });
+        document.getElementById("adminCardBody").addEventListener("click", e => { const b = e.target.closest("[data-cunlock]"); if (!b) return; const cards = readStore(STORE_KEYS.usedCards, []); cards.splice(Number(b.dataset.cunlock), 1); writeStore(STORE_KEYS.usedCards, cards); renderAdminTables(); renderLockedHashes(); toast("Đã gỡ khóa hash thẻ test.", "info"); });
+        document.getElementById("adminVipOverrideSelect").addEventListener("change", () => { writeStore(STORE_KEYS.vipOverride, document.getElementById("adminVipOverrideSelect").value); syncVipUi(); renderStats(); toast("Đã cập nhật ghi đè VIP.", "ok"); });
+        document.getElementById("adminGrantGemsBtn").addEventListener("click", () => { setGems(getGems() + 20); addVipXp(20); syncVipUi(); renderRareShop(); renderStats(); toast("Đã cấp +20💎", "ok"); });
+        document.getElementById("studioSaveBtn").addEventListener("click", () => { const id = Math.min(100, Math.max(1, Number(document.getElementById("studioStyleIdInput").value) || 1)); const hue = Math.min(360, Math.max(0, Number(document.getElementById("studioHueInput").value) || 0)); const speed = Math.min(2.2, Math.max(0.5, Number(document.getElementById("studioSpeedInput").value) || 1)); const ov = readStore(STORE_KEYS.overrides, {}); ov[id] = { hue, speed }; writeStore(STORE_KEYS.overrides, ov); renderCatalog(); toast(`Đã lưu override #${String(id).padStart(3, "0")}.`, "ok"); });
+
+        window.addEventListener("resize", resizeStage);
+      }
+
+      window.addEventListener("load", async () => {
+        detectStorage(); bindAll(); resizeStage(); setGems(getGems());
+        document.getElementById("adminVipOverrideSelect").value = String(readStore(STORE_KEYS.vipOverride, "auto"));
+        renderTierGrid(); renderTierHistory(); renderLockedHashes(); syncVipUi(); syncHoloCard(); renderCatalog(); renderTubeMatrix(); renderRareShop(); renderGetKeyTable();
+        try { const link = new URLSearchParams(window.location.search).get("link"); if (link) { await importBundleToken(link); renderGetKeyTable(); toast("Đã nạp gói key từ ?link=.", "ok"); } } catch (_) {}
+        syncSessionUi(); setInterval(syncSessionUi, 1000); requestAnimationFrame(loopCanvas);
+      });
+    })();
+  </script>
+</body>
+</html>
